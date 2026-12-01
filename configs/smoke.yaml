@@ -1,0 +1,12 @@
+extends: full.yaml
+profile: smoke
+seeds: [0, 1]
+pretrained: false
+batch_size: 8
+max_batches: 2
+bootstrap_samples: 50
+epochs: {student: 1, teacher: 1}
+hpo_trials: {student: 2, teacher: 2}
+campaign:
+  big_models: false
+  use_recipes: [base, ls+mix+ema]

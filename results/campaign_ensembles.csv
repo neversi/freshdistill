@@ -1,0 +1,21 @@
+what,seed,test_f1,best_single
+teacher ensemble (tta),0,0.8931,0.8879
+teacher ensemble (tta),1,0.9124,0.9099
+teacher ensemble (tta),2,0.9268,0.9175
+teacher ensemble (tta),3,0.9111,0.902
+teacher ensemble (tta),4,0.848,0.8828
+student ensemble ce[ls+mix+ema+long],0,0.8722,0.897
+student ensemble ce[ls+mix+ema+long],1,0.8987,0.8876
+student ensemble ce[base],0,0.8965,0.9146
+student ensemble ce[base],1,0.902,0.8942
+student ensemble ce[base],2,0.924,0.8761
+student ensemble ce[base],3,0.8902,0.9072
+student ensemble ce[base],4,0.8455,0.8629
+student ensemble ce[ema],0,0.895,0.9186
+student ensemble ce[ema],1,0.9295,0.9119
+student ensemble ce[ls+mix+ema],0,0.8968,0.9049
+student ensemble ce[ls+mix+ema],1,0.8786,0.9027
+student ensemble ce[ls],0,0.89,0.8978
+student ensemble ce[ls],1,0.9129,0.8964
+student ensemble ce[mix],0,0.8942,0.9005
+student ensemble ce[mix],1,0.9064,0.9095

@@ -1,0 +1,21 @@
+{
+  "pool": [
+    "convnext_t_in1k",
+    "dinov2_vitb14",
+    "dinov2_vitl14",
+    "convnext_s_in22k"
+  ],
+  "lead": "convnext_s_in22k",
+  "recipes": {
+    "convnext_t_in1k": "all+long",
+    "dinov2_vitb14": "ls",
+    "dinov2_vitl14": "all+long",
+    "convnext_s_in22k": "base"
+  },
+  "val": {
+    "convnext_t_in1k": 0.8939839452265552,
+    "dinov2_vitb14": 0.8990117754430464,
+    "dinov2_vitl14": 0.9040555196315274,
+    "convnext_s_in22k": 0.9288566337708768
+  }
+}

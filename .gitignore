@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+
+# Experiment outputs and data (large; recreated by `make data` / `make train`)
+outputs/
+freshdistill_v2_local/
+data/raw/
+*.npz
+*.zip
+*.tgz
+
+# Model weights: published as release assets, fetched by `make checkpoints`
+checkpoints/*.pt
+release/

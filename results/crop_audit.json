@@ -1,0 +1,17 @@
+{
+  "images": 758,
+  "crops": 924,
+  "dropped": 0,
+  "exif_rotated_images": 280,
+  "crops_from_exif_rotated_images": 338,
+  "class_counts": {
+    "strawberry/unripe": 112,
+    "strawberry/partially_ripe": 79,
+    "strawberry/ripe": 69,
+    "strawberry/rotten": 88,
+    "avocado/unripe": 156,
+    "avocado/partially_ripe": 112,
+    "avocado/ripe": 48,
+    "avocado/rotten": 260
+  }
+}

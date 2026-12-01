@@ -1,0 +1,52 @@
+# Full experiment on a GPU. These values produced the results in results/.
+profile: full
+max_gpu_hours: 10            # training-time budget, summed over sessions (resumable)
+
+seeds: [0, 1, 2, 3, 4]       # session-grouped splits s0..s4
+selection_splits: [0, 1]     # techniques are chosen on validation scores of these splits only
+pretrained: true
+batch_size: 64
+max_batches: 0               # 0 = full epochs; >0 caps batches per epoch (smoke tests)
+bootstrap_samples: 1000
+
+epochs: {student: 40, teacher: 30}
+hpo_trials: {student: 8, teacher: 6}
+
+# Knowledge-distillation (temperature, alpha) grid searched per teacher and split.
+kd_grid: [[2.0, 0.5], [2.0, 0.9], [4.0, 0.5], [4.0, 0.9]]
+
+# Latin-hypercube ranges per model family; trial 0 is always the anchor recipe.
+search_spaces:
+  cnn_student:
+    lr: [1.0e-4, 3.0e-3]
+    wd: [1.0e-3, 0.1]
+    smin: [0.25, 0.8]
+    layer_decay: null
+    anchor: {lr: 3.0e-4, wd: 0.05, smin: 0.6, layer_decay: 1.0}
+  vit_student:
+    lr: [3.0e-5, 1.0e-3]
+    wd: [1.0e-3, 0.1]
+    smin: [0.25, 0.8]
+    layer_decay: [0.65, 0.95]
+    anchor: {lr: 3.0e-4, wd: 0.05, smin: 0.6, layer_decay: 1.0}
+  teacher:
+    lr: [1.0e-5, 3.0e-4]
+    wd: [1.0e-3, 0.1]
+    smin: [0.25, 0.8]
+    layer_decay: [0.65, 0.95]
+    anchor: {lr: 1.0e-4, wd: 0.05, smin: 0.6, layer_decay: 1.0}
+
+# Baseline queue: optional ViT-S teacher (teacher-size comparison).
+run_extras: false
+
+campaign:
+  min_gain: 0.005            # a technique must beat the base recipe by this much
+  big_models: true           # DINOv2 ViT-L/14, ConvNeXt-S IN-22k, EfficientNet-B2, ConvNeXt-Nano
+  use_recipes: null          # null = all recipes below
+  recipes:                   # ls = label smoothing, mix = mixup/CutMix prob., ema = weight EMA, long = epoch factor
+    base: {}
+    ls: {ls: 0.1}
+    mix: {mix: 0.5}
+    ema: {ema: 0.98}
+    ls+mix+ema: {ls: 0.1, mix: 0.5, ema: 0.98}
+    all+long: {ls: 0.1, mix: 0.5, ema: 0.98, long: 1.5}

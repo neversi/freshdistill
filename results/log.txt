@@ -1,0 +1,726 @@
+2026-11-29 02:02:20 Device: NVIDIA A100-SXM4-40GB | profile: full | results: /content/fd/full
+2026-11-29 02:02:31 Restoring prepared data from Drive
+2026-11-29 02:02:38 Cached 924 crops; 342 with a solid background
+2026-11-29 02:02:38 Queue start; budget used so far 0.00 of 14.0 h
+2026-11-29 02:03:18 mnv3_small/t00_f0: val F1 best 0.860 @ 24, last-3 0.847, 40s, budget used 0.01 h
+2026-11-29 02:03:46 mnv3_small/t01_f0: val F1 best 0.873 @ 38, last-3 0.869, 28s, budget used 0.02 h
+2026-11-29 02:04:15 mnv3_small/t02_f0: val F1 best 0.823 @ 23, last-3 0.794, 29s, budget used 0.03 h
+2026-11-29 02:04:36 Device: NVIDIA A100-SXM4-40GB | profile: full | results: /content/fd/full
+2026-11-29 02:04:46 Cached 924 crops; 342 with a solid background
+2026-11-29 02:04:47 Queue start; budget used so far 0.03 of 14.0 h
+2026-11-29 02:05:23 mnv3_small/t03_f0: val F1 best 0.844 @ 17, last-3 0.822, 36s, budget used 0.04 h
+2026-11-29 02:05:53 mnv3_small/t04_f0: val F1 best 0.800 @ 24, last-3 0.771, 30s, budget used 0.05 h
+2026-11-29 02:06:24 mnv3_small/t05_f0: val F1 best 0.865 @ 34, last-3 0.847, 30s, budget used 0.05 h
+2026-11-29 02:06:54 mnv3_small/t06_f0: val F1 best 0.815 @ 36, last-3 0.794, 30s, budget used 0.06 h
+2026-11-29 02:07:25 mnv3_small/t07_f0: val F1 best 0.829 @ 10, last-3 0.812, 31s, budget used 0.07 h
+2026-11-29 02:07:55 mnv3_small/t01_f1: val F1 best 0.849 @ 35, last-3 0.839, 30s, budget used 0.08 h
+2026-11-29 02:08:27 mnv3_small/t01_f2: val F1 best 0.836 @ 31, last-3 0.813, 32s, budget used 0.09 h
+2026-11-29 02:08:58 mnv3_small/t05_f1: val F1 best 0.798 @ 19, last-3 0.753, 31s, budget used 0.10 h
+2026-11-29 02:09:29 mnv3_small/t05_f2: val F1 best 0.818 @ 32, last-3 0.805, 31s, budget used 0.11 h
+2026-11-29 02:09:59 mnv3_small/t00_f1: val F1 best 0.849 @ 31, last-3 0.824, 31s, budget used 0.11 h
+2026-11-29 02:10:30 mnv3_small/t00_f2: val F1 best 0.853 @ 38, last-3 0.848, 31s, budget used 0.12 h
+2026-11-29 02:11:01 mnv3_small/t03_f1: val F1 best 0.849 @ 18, last-3 0.792, 31s, budget used 0.13 h
+2026-11-29 02:11:32 mnv3_small/t03_f2: val F1 best 0.873 @ 18, last-3 0.846, 31s, budget used 0.14 h
+2026-11-29 02:11:32 HPO mnv3_small: trial 1 {'layer_decay': 1.0, 'lr': 0.0008330607269522346, 'wd': 0.08373713191797204, 'smin': 0.40392350883358474} CV macro-F1 0.840
+2026-11-29 02:12:16 mnv3_large/t00_f0: val F1 best 0.884 @ 31, last-3 0.871, 44s, budget used 0.15 h
+2026-11-29 02:12:52 mnv3_large/t01_f0: val F1 best 0.897 @ 39, last-3 0.894, 36s, budget used 0.16 h
+2026-11-29 02:13:42 mnv3_large/t02_f0: val F1 best 0.855 @ 15, last-3 0.829, 50s, budget used 0.18 h
+2026-11-29 02:14:18 mnv3_large/t03_f0: val F1 best 0.813 @ 29, last-3 0.811, 36s, budget used 0.19 h
+2026-11-29 02:14:54 mnv3_large/t04_f0: val F1 best 0.821 @ 26, last-3 0.799, 36s, budget used 0.20 h
+2026-11-29 02:15:30 mnv3_large/t05_f0: val F1 best 0.874 @ 19, last-3 0.849, 36s, budget used 0.21 h
+2026-11-29 02:16:06 mnv3_large/t06_f0: val F1 best 0.900 @ 36, last-3 0.896, 36s, budget used 0.22 h
+2026-11-29 02:16:42 mnv3_large/t07_f0: val F1 best 0.788 @ 9, last-3 0.777, 36s, budget used 0.23 h
+2026-11-29 02:17:18 mnv3_large/t06_f1: val F1 best 0.863 @ 19, last-3 0.814, 36s, budget used 0.24 h
+2026-11-29 02:17:56 mnv3_large/t06_f2: val F1 best 0.827 @ 11, last-3 0.805, 38s, budget used 0.25 h
+2026-11-29 02:18:32 mnv3_large/t01_f1: val F1 best 0.839 @ 23, last-3 0.818, 36s, budget used 0.26 h
+2026-11-29 02:19:08 mnv3_large/t01_f2: val F1 best 0.866 @ 13, last-3 0.835, 36s, budget used 0.27 h
+2026-11-29 02:19:44 mnv3_large/t00_f1: val F1 best 0.806 @ 36, last-3 0.784, 36s, budget used 0.28 h
+2026-11-29 02:20:21 mnv3_large/t00_f2: val F1 best 0.849 @ 22, last-3 0.835, 36s, budget used 0.29 h
+2026-11-29 02:20:57 mnv3_large/t05_f1: val F1 best 0.807 @ 18, last-3 0.784, 36s, budget used 0.30 h
+2026-11-29 02:21:33 mnv3_large/t05_f2: val F1 best 0.850 @ 6, last-3 0.820, 36s, budget used 0.31 h
+2026-11-29 02:21:33 HPO mnv3_large: trial 1 {'layer_decay': 1.0, 'lr': 0.0008330607269522346, 'wd': 0.08373713191797204, 'smin': 0.40392350883358474} CV macro-F1 0.849
+2026-11-29 02:22:24 effnet_b0/t00_f0: val F1 best 0.857 @ 23, last-3 0.825, 51s, budget used 0.32 h
+2026-11-29 02:23:05 effnet_b0/t01_f0: val F1 best 0.838 @ 20, last-3 0.832, 40s, budget used 0.33 h
+2026-11-29 02:23:45 effnet_b0/t02_f0: val F1 best 0.862 @ 18, last-3 0.824, 40s, budget used 0.34 h
+2026-11-29 02:24:26 effnet_b0/t03_f0: val F1 best 0.855 @ 12, last-3 0.832, 41s, budget used 0.35 h
+2026-11-29 02:25:07 effnet_b0/t04_f0: val F1 best 0.823 @ 9, last-3 0.807, 41s, budget used 0.37 h
+2026-11-29 02:25:48 effnet_b0/t05_f0: val F1 best 0.846 @ 30, last-3 0.836, 41s, budget used 0.38 h
+2026-11-29 02:26:12 Device: NVIDIA A100-SXM4-40GB | profile: full | results: /content/fd/full
+2026-11-29 02:26:22 Cached 924 crops; 342 with a solid background
+2026-11-29 02:26:22 Queue start; budget used so far 0.38 of 14.0 h
+2026-11-29 02:27:07 effnet_b0/t06_f0: val F1 best 0.879 @ 40, last-3 0.873, 45s, budget used 0.39 h
+2026-11-29 02:27:43 effnet_b0/t07_f0: val F1 best 0.825 @ 24, last-3 0.808, 36s, budget used 0.40 h
+2026-11-29 02:28:19 effnet_b0/t06_f1: val F1 best 0.836 @ 30, last-3 0.823, 36s, budget used 0.41 h
+2026-11-29 02:28:56 effnet_b0/t06_f2: val F1 best 0.850 @ 21, last-3 0.831, 38s, budget used 0.42 h
+2026-11-29 02:29:32 effnet_b0/t05_f1: val F1 best 0.833 @ 17, last-3 0.820, 36s, budget used 0.43 h
+2026-11-29 02:30:08 effnet_b0/t05_f2: val F1 best 0.866 @ 36, last-3 0.855, 36s, budget used 0.44 h
+2026-11-29 02:30:44 effnet_b0/t01_f1: val F1 best 0.850 @ 15, last-3 0.766, 36s, budget used 0.45 h
+2026-11-29 02:31:21 effnet_b0/t01_f2: val F1 best 0.830 @ 7, last-3 0.810, 36s, budget used 0.46 h
+2026-11-29 02:31:57 effnet_b0/t03_f1: val F1 best 0.796 @ 19, last-3 0.778, 36s, budget used 0.47 h
+2026-11-29 02:32:33 effnet_b0/t03_f2: val F1 best 0.870 @ 10, last-3 0.844, 36s, budget used 0.48 h
+2026-11-29 02:32:33 HPO effnet_b0: trial 6 {'layer_decay': 1.0, 'lr': 0.0027545767407679347, 'wd': 0.02935372120217512, 'smin': 0.6788851898375714} CV macro-F1 0.842
+2026-11-29 02:33:05 deit_tiny/t00_f0: val F1 best 0.882 @ 23, last-3 0.872, 32s, budget used 0.49 h
+2026-11-29 02:33:37 deit_tiny/t01_f0: val F1 best 0.855 @ 29, last-3 0.832, 32s, budget used 0.50 h
+2026-11-29 02:34:10 deit_tiny/t02_f0: val F1 best 0.855 @ 27, last-3 0.839, 32s, budget used 0.51 h
+2026-11-29 02:34:42 deit_tiny/t03_f0: val F1 best 0.880 @ 14, last-3 0.873, 33s, budget used 0.52 h
+2026-11-29 02:35:15 deit_tiny/t04_f0: val F1 best 0.746 @ 33, last-3 0.746, 32s, budget used 0.53 h
+2026-11-29 02:35:47 deit_tiny/t05_f0: val F1 best 0.883 @ 22, last-3 0.864, 32s, budget used 0.53 h
+2026-11-29 02:36:20 deit_tiny/t06_f0: val F1 best 0.865 @ 16, last-3 0.839, 32s, budget used 0.54 h
+2026-11-29 02:36:52 deit_tiny/t07_f0: val F1 best 0.886 @ 23, last-3 0.884, 33s, budget used 0.55 h
+2026-11-29 02:37:25 deit_tiny/t07_f1: val F1 best 0.859 @ 6, last-3 0.834, 33s, budget used 0.56 h
+2026-11-29 02:37:57 deit_tiny/t07_f2: val F1 best 0.845 @ 18, last-3 0.824, 33s, budget used 0.57 h
+2026-11-29 02:38:30 deit_tiny/t03_f1: val F1 best 0.851 @ 10, last-3 0.822, 32s, budget used 0.58 h
+2026-11-29 02:39:02 deit_tiny/t03_f2: val F1 best 0.843 @ 24, last-3 0.827, 32s, budget used 0.59 h
+2026-11-29 02:39:33 deit_tiny/t00_f1: val F1 best 0.852 @ 13, last-3 0.829, 31s, budget used 0.60 h
+2026-11-29 02:40:05 deit_tiny/t00_f2: val F1 best 0.847 @ 10, last-3 0.824, 31s, budget used 0.61 h
+2026-11-29 02:40:37 deit_tiny/t05_f1: val F1 best 0.875 @ 37, last-3 0.875, 32s, budget used 0.61 h
+2026-11-29 02:41:10 deit_tiny/t05_f2: val F1 best 0.880 @ 7, last-3 0.874, 32s, budget used 0.62 h
+2026-11-29 02:41:10 HPO deit_tiny: trial 5 {'layer_decay': 0.8890276905201003, 'lr': 0.00023828882067428135, 'wd': 0.0026105100267771082, 'smin': 0.3835940657434912} CV macro-F1 0.871
+2026-11-29 02:41:54 convnext_t_in1k/t00_f0: val F1 best 0.886 @ 16, last-3 0.862, 44s, budget used 0.64 h
+2026-11-29 02:42:24 convnext_t_in1k/t01_f0: val F1 best 0.815 @ 20, last-3 0.801, 30s, budget used 0.64 h
+2026-11-29 02:42:54 convnext_t_in1k/t02_f0: val F1 best 0.671 @ 20, last-3 0.669, 30s, budget used 0.65 h
+2026-11-29 02:43:24 convnext_t_in1k/t03_f0: val F1 best 0.635 @ 25, last-3 0.635, 30s, budget used 0.66 h
+2026-11-29 02:43:54 convnext_t_in1k/t04_f0: val F1 best 0.626 @ 20, last-3 0.624, 30s, budget used 0.67 h
+2026-11-29 02:44:24 convnext_t_in1k/t05_f0: val F1 best 0.867 @ 14, last-3 0.857, 30s, budget used 0.68 h
+2026-11-29 02:44:54 convnext_t_in1k/t00_f1: val F1 best 0.864 @ 12, last-3 0.844, 29s, budget used 0.69 h
+2026-11-29 02:45:23 convnext_t_in1k/t00_f2: val F1 best 0.888 @ 24, last-3 0.884, 30s, budget used 0.69 h
+2026-11-29 02:45:53 convnext_t_in1k/t05_f1: val F1 best 0.861 @ 9, last-3 0.849, 30s, budget used 0.70 h
+2026-11-29 02:46:24 convnext_t_in1k/t05_f2: val F1 best 0.873 @ 17, last-3 0.856, 30s, budget used 0.71 h
+2026-11-29 02:46:54 convnext_t_in1k/t01_f1: val F1 best 0.838 @ 26, last-3 0.829, 30s, budget used 0.72 h
+2026-11-29 02:47:24 convnext_t_in1k/t01_f2: val F1 best 0.810 @ 14, last-3 0.804, 30s, budget used 0.73 h
+2026-11-29 02:47:24 HPO convnext_t_in1k: trial 0 {'lr': 0.0001, 'wd': 0.05, 'smin': 0.6, 'layer_decay': 1.0} CV macro-F1 0.863
+2026-11-29 02:48:03 dinov2_vitb14/t00_f0: val F1 best 0.881 @ 28, last-3 0.881, 39s, budget used 0.74 h
+2026-11-29 02:48:41 dinov2_vitb14/t01_f0: val F1 best 0.896 @ 14, last-3 0.866, 38s, budget used 0.75 h
+2026-11-29 02:49:19 dinov2_vitb14/t02_f0: val F1 best 0.859 @ 7, last-3 0.851, 38s, budget used 0.76 h
+2026-11-29 02:49:57 dinov2_vitb14/t03_f0: val F1 best 0.889 @ 14, last-3 0.864, 38s, budget used 0.77 h
+2026-11-29 02:50:35 dinov2_vitb14/t04_f0: val F1 best 0.866 @ 20, last-3 0.837, 38s, budget used 0.78 h
+2026-11-29 02:51:13 dinov2_vitb14/t05_f0: val F1 best 0.884 @ 8, last-3 0.858, 38s, budget used 0.79 h
+2026-11-29 02:51:50 dinov2_vitb14/t00_f1: val F1 best 0.809 @ 24, last-3 0.788, 36s, budget used 0.80 h
+2026-11-29 02:52:26 dinov2_vitb14/t00_f2: val F1 best 0.862 @ 14, last-3 0.835, 37s, budget used 0.81 h
+2026-11-29 02:53:05 dinov2_vitb14/t01_f1: val F1 best 0.840 @ 23, last-3 0.834, 38s, budget used 0.82 h
+2026-11-29 02:53:43 dinov2_vitb14/t01_f2: val F1 best 0.883 @ 7, last-3 0.848, 38s, budget used 0.83 h
+2026-11-29 02:54:21 dinov2_vitb14/t03_f1: val F1 best 0.879 @ 14, last-3 0.870, 38s, budget used 0.84 h
+2026-11-29 02:55:00 dinov2_vitb14/t03_f2: val F1 best 0.883 @ 22, last-3 0.871, 38s, budget used 0.85 h
+2026-11-29 02:55:00 HPO dinov2_vitb14: trial 3 {'layer_decay': 0.9498356899897911, 'lr': 1.364031014160049e-05, 'wd': 0.00669839926405594, 'smin': 0.4902561090466314} CV macro-F1 0.868
+2026-11-29 02:56:01 runs/T_convnext_t_in1k_s0: val F1 best 0.940 @ 17, last-3 0.925, 61s, budget used 0.87 h
+2026-11-29 02:56:34 runs/T_convnext_t_in1k_s0_f0: val F1 best 0.923 @ 22, last-3 0.900, 33s, budget used 0.88 h
+2026-11-29 02:57:07 runs/T_convnext_t_in1k_s0_f1: val F1 best 0.936 @ 11, last-3 0.880, 33s, budget used 0.89 h
+2026-11-29 02:57:40 runs/T_convnext_t_in1k_s0_f2: val F1 best 0.921 @ 19, last-3 0.906, 33s, budget used 0.90 h
+2026-11-29 02:58:42 runs/T_dinov2_vitb14_s0: val F1 best 0.937 @ 16, last-3 0.937, 61s, budget used 0.92 h
+2026-11-29 02:59:25 runs/T_dinov2_vitb14_s0_f0: val F1 best 0.937 @ 20, last-3 0.937, 43s, budget used 0.93 h
+2026-11-29 03:00:09 runs/T_dinov2_vitb14_s0_f1: val F1 best 0.930 @ 27, last-3 0.927, 43s, budget used 0.94 h
+2026-11-29 03:00:53 runs/T_dinov2_vitb14_s0_f2: val F1 best 0.954 @ 11, last-3 0.933, 44s, budget used 0.95 h
+2026-11-29 03:01:37 kd_convnext_t_in1k_s0/T2_a0.5_f0: val F1 best 0.871 @ 35, last-3 0.859, 44s, budget used 0.96 h
+2026-11-29 03:02:16 kd_convnext_t_in1k_s0/T2_a0.5_f1: val F1 best 0.874 @ 29, last-3 0.864, 39s, budget used 0.98 h
+2026-11-29 03:02:56 kd_convnext_t_in1k_s0/T2_a0.5_f2: val F1 best 0.838 @ 27, last-3 0.831, 40s, budget used 0.99 h
+2026-11-29 03:03:34 kd_convnext_t_in1k_s0/T2_a0.9_f0: val F1 best 0.909 @ 29, last-3 0.904, 38s, budget used 1.00 h
+2026-11-29 03:04:12 kd_convnext_t_in1k_s0/T2_a0.9_f1: val F1 best 0.843 @ 34, last-3 0.829, 38s, budget used 1.01 h
+2026-11-29 03:04:51 kd_convnext_t_in1k_s0/T2_a0.9_f2: val F1 best 0.853 @ 34, last-3 0.835, 39s, budget used 1.02 h
+2026-11-29 03:05:29 kd_convnext_t_in1k_s0/T4_a0.5_f0: val F1 best 0.905 @ 36, last-3 0.887, 38s, budget used 1.03 h
+2026-11-29 03:06:08 kd_convnext_t_in1k_s0/T4_a0.5_f1: val F1 best 0.870 @ 40, last-3 0.861, 38s, budget used 1.04 h
+2026-11-29 03:06:46 kd_convnext_t_in1k_s0/T4_a0.5_f2: val F1 best 0.850 @ 27, last-3 0.822, 38s, budget used 1.05 h
+2026-11-29 03:07:24 kd_convnext_t_in1k_s0/T4_a0.9_f0: val F1 best 0.853 @ 28, last-3 0.843, 38s, budget used 1.06 h
+2026-11-29 03:08:03 kd_convnext_t_in1k_s0/T4_a0.9_f1: val F1 best 0.859 @ 37, last-3 0.855, 38s, budget used 1.07 h
+2026-11-29 03:08:41 kd_convnext_t_in1k_s0/T4_a0.9_f2: val F1 best 0.854 @ 32, last-3 0.826, 39s, budget used 1.08 h
+2026-11-29 03:08:41 KD HPO convnext_t_in1k s0: T=4 alpha=0.5
+2026-11-29 03:09:20 kd_dinov2_vitb14_s0/T2_a0.5_f0: val F1 best 0.918 @ 24, last-3 0.900, 38s, budget used 1.09 h
+2026-11-29 03:09:58 kd_dinov2_vitb14_s0/T2_a0.5_f1: val F1 best 0.862 @ 16, last-3 0.843, 38s, budget used 1.10 h
+2026-11-29 03:10:37 kd_dinov2_vitb14_s0/T2_a0.5_f2: val F1 best 0.883 @ 28, last-3 0.855, 39s, budget used 1.11 h
+2026-11-29 03:11:15 kd_dinov2_vitb14_s0/T2_a0.9_f0: val F1 best 0.896 @ 29, last-3 0.887, 38s, budget used 1.13 h
+2026-11-29 03:11:54 kd_dinov2_vitb14_s0/T2_a0.9_f1: val F1 best 0.865 @ 29, last-3 0.852, 39s, budget used 1.14 h
+2026-11-29 03:12:32 kd_dinov2_vitb14_s0/T2_a0.9_f2: val F1 best 0.880 @ 30, last-3 0.876, 38s, budget used 1.15 h
+2026-11-29 03:13:11 kd_dinov2_vitb14_s0/T4_a0.5_f0: val F1 best 0.916 @ 21, last-3 0.873, 38s, budget used 1.16 h
+2026-11-29 03:13:49 kd_dinov2_vitb14_s0/T4_a0.5_f1: val F1 best 0.866 @ 19, last-3 0.856, 38s, budget used 1.17 h
+2026-11-29 03:14:28 kd_dinov2_vitb14_s0/T4_a0.5_f2: val F1 best 0.895 @ 31, last-3 0.869, 38s, budget used 1.18 h
+2026-11-29 03:15:06 kd_dinov2_vitb14_s0/T4_a0.9_f0: val F1 best 0.928 @ 35, last-3 0.919, 39s, budget used 1.19 h
+2026-11-29 03:15:45 kd_dinov2_vitb14_s0/T4_a0.9_f1: val F1 best 0.872 @ 21, last-3 0.851, 38s, budget used 1.20 h
+2026-11-29 03:16:23 kd_dinov2_vitb14_s0/T4_a0.9_f2: val F1 best 0.888 @ 24, last-3 0.853, 38s, budget used 1.21 h
+2026-11-29 03:16:23 KD HPO dinov2_vitb14 s0: T=4 alpha=0.9
+2026-11-29 03:17:17 runs/S_mnv3_small_ce_s0: val F1 best 0.930 @ 32, last-3 0.930, 54s, budget used 1.23 h
+2026-11-29 03:18:25 runs/S_mnv3_large_ce_s0: val F1 best 0.949 @ 23, last-3 0.909, 68s, budget used 1.24 h
+2026-11-29 03:19:31 runs/S_effnet_b0_ce_s0: val F1 best 0.937 @ 38, last-3 0.912, 66s, budget used 1.26 h
+2026-11-29 03:20:25 runs/S_deit_tiny_ce_s0: val F1 best 0.951 @ 17, last-3 0.943, 54s, budget used 1.28 h
+2026-11-29 03:21:17 runs/S_mnv3_small_kd-cf_convnext_t_in1k_s0: val F1 best 0.955 @ 27, last-3 0.946, 51s, budget used 1.29 h
+2026-11-29 03:22:13 runs/S_mnv3_large_kd-cf_convnext_t_in1k_s0: val F1 best 0.954 @ 10, last-3 0.931, 56s, budget used 1.31 h
+2026-11-29 03:23:15 runs/S_effnet_b0_kd-cf_convnext_t_in1k_s0: val F1 best 0.958 @ 28, last-3 0.928, 62s, budget used 1.33 h
+2026-11-29 03:24:09 runs/S_deit_tiny_kd-cf_convnext_t_in1k_s0: val F1 best 0.960 @ 17, last-3 0.929, 54s, budget used 1.34 h
+2026-11-29 03:25:00 runs/S_mnv3_small_kd-cf_dinov2_vitb14_s0: val F1 best 0.945 @ 20, last-3 0.930, 52s, budget used 1.35 h
+2026-11-29 03:25:57 runs/S_mnv3_large_kd-cf_dinov2_vitb14_s0: val F1 best 0.942 @ 9, last-3 0.923, 56s, budget used 1.37 h
+2026-11-29 03:26:58 runs/S_effnet_b0_kd-cf_dinov2_vitb14_s0: val F1 best 0.915 @ 12, last-3 0.892, 61s, budget used 1.39 h
+2026-11-29 03:27:52 runs/S_deit_tiny_kd-cf_dinov2_vitb14_s0: val F1 best 0.954 @ 9, last-3 0.943, 54s, budget used 1.40 h
+2026-11-29 03:28:44 runs/S_mnv3_small_kd-insample_convnext_t_in1k_s0: val F1 best 0.933 @ 14, last-3 0.890, 51s, budget used 1.42 h
+2026-11-29 03:29:35 runs/S_mnv3_small_kd-insample_dinov2_vitb14_s0: val F1 best 0.942 @ 19, last-3 0.921, 51s, budget used 1.43 h
+2026-11-29 03:30:28 runs/S_mnv3_small_ce_bg_s0: val F1 best 0.955 @ 39, last-3 0.946, 52s, budget used 1.45 h
+2026-11-29 03:31:20 runs/S_mnv3_small_kd-cf_dinov2_vitb14_bg_s0: val F1 best 0.928 @ 18, last-3 0.903, 53s, budget used 1.46 h
+2026-11-29 03:31:20 Split s0 complete
+2026-11-29 03:32:12 runs/T_convnext_t_in1k_s1: val F1 best 0.879 @ 13, last-3 0.802, 52s, budget used 1.47 h
+2026-11-29 03:32:48 runs/T_convnext_t_in1k_s1_f0: val F1 best 0.892 @ 16, last-3 0.884, 36s, budget used 1.48 h
+2026-11-29 03:33:24 runs/T_convnext_t_in1k_s1_f1: val F1 best 0.846 @ 22, last-3 0.828, 36s, budget used 1.49 h
+2026-11-29 03:34:01 runs/T_convnext_t_in1k_s1_f2: val F1 best 0.844 @ 18, last-3 0.771, 36s, budget used 1.50 h
+2026-11-29 03:35:05 runs/T_dinov2_vitb14_s1: val F1 best 0.856 @ 7, last-3 0.832, 64s, budget used 1.52 h
+2026-11-29 03:35:51 runs/T_dinov2_vitb14_s1_f0: val F1 best 0.909 @ 10, last-3 0.908, 47s, budget used 1.54 h
+2026-11-29 03:36:39 runs/T_dinov2_vitb14_s1_f1: val F1 best 0.829 @ 16, last-3 0.810, 47s, budget used 1.55 h
+2026-11-29 03:37:26 runs/T_dinov2_vitb14_s1_f2: val F1 best 0.873 @ 9, last-3 0.794, 47s, budget used 1.56 h
+2026-11-29 03:38:12 kd_convnext_t_in1k_s1/T2_a0.5_f0: val F1 best 0.892 @ 17, last-3 0.880, 47s, budget used 1.57 h
+2026-11-29 03:38:59 kd_convnext_t_in1k_s1/T2_a0.5_f1: val F1 best 0.889 @ 21, last-3 0.868, 47s, budget used 1.59 h
+2026-11-29 03:39:46 kd_convnext_t_in1k_s1/T2_a0.5_f2: val F1 best 0.854 @ 26, last-3 0.826, 47s, budget used 1.60 h
+2026-11-29 03:40:33 kd_convnext_t_in1k_s1/T2_a0.9_f0: val F1 best 0.891 @ 28, last-3 0.888, 47s, budget used 1.61 h
+2026-11-29 03:41:20 kd_convnext_t_in1k_s1/T2_a0.9_f1: val F1 best 0.882 @ 35, last-3 0.870, 47s, budget used 1.63 h
+2026-11-29 03:42:07 kd_convnext_t_in1k_s1/T2_a0.9_f2: val F1 best 0.846 @ 29, last-3 0.823, 47s, budget used 1.64 h
+2026-11-29 03:42:53 kd_convnext_t_in1k_s1/T4_a0.5_f0: val F1 best 0.890 @ 23, last-3 0.866, 47s, budget used 1.65 h
+2026-11-29 03:43:40 kd_convnext_t_in1k_s1/T4_a0.5_f1: val F1 best 0.889 @ 28, last-3 0.864, 47s, budget used 1.67 h
+2026-11-29 03:44:27 kd_convnext_t_in1k_s1/T4_a0.5_f2: val F1 best 0.857 @ 28, last-3 0.851, 47s, budget used 1.68 h
+2026-11-29 03:45:14 kd_convnext_t_in1k_s1/T4_a0.9_f0: val F1 best 0.896 @ 31, last-3 0.894, 47s, budget used 1.69 h
+2026-11-29 03:46:00 kd_convnext_t_in1k_s1/T4_a0.9_f1: val F1 best 0.866 @ 27, last-3 0.836, 47s, budget used 1.70 h
+2026-11-29 03:46:47 kd_convnext_t_in1k_s1/T4_a0.9_f2: val F1 best 0.888 @ 39, last-3 0.884, 47s, budget used 1.72 h
+2026-11-29 03:46:47 KD HPO convnext_t_in1k s1: T=4 alpha=0.9
+2026-11-29 03:47:34 kd_dinov2_vitb14_s1/T2_a0.5_f0: val F1 best 0.893 @ 28, last-3 0.865, 47s, budget used 1.73 h
+2026-11-29 03:48:21 kd_dinov2_vitb14_s1/T2_a0.5_f1: val F1 best 0.889 @ 19, last-3 0.879, 47s, budget used 1.74 h
+2026-11-29 03:49:08 kd_dinov2_vitb14_s1/T2_a0.5_f2: val F1 best 0.881 @ 33, last-3 0.872, 47s, budget used 1.76 h
+2026-11-29 03:49:54 kd_dinov2_vitb14_s1/T2_a0.9_f0: val F1 best 0.906 @ 16, last-3 0.876, 47s, budget used 1.77 h
+2026-11-29 03:50:41 kd_dinov2_vitb14_s1/T2_a0.9_f1: val F1 best 0.892 @ 22, last-3 0.867, 47s, budget used 1.78 h
+2026-11-29 03:51:28 kd_dinov2_vitb14_s1/T2_a0.9_f2: val F1 best 0.862 @ 27, last-3 0.850, 47s, budget used 1.80 h
+2026-11-29 03:52:15 kd_dinov2_vitb14_s1/T4_a0.5_f0: val F1 best 0.907 @ 35, last-3 0.899, 47s, budget used 1.81 h
+2026-11-29 03:53:02 kd_dinov2_vitb14_s1/T4_a0.5_f1: val F1 best 0.918 @ 35, last-3 0.912, 47s, budget used 1.82 h
+2026-11-29 03:53:48 kd_dinov2_vitb14_s1/T4_a0.5_f2: val F1 best 0.882 @ 31, last-3 0.867, 47s, budget used 1.83 h
+2026-11-29 03:54:35 kd_dinov2_vitb14_s1/T4_a0.9_f0: val F1 best 0.896 @ 25, last-3 0.879, 47s, budget used 1.85 h
+2026-11-29 03:55:22 kd_dinov2_vitb14_s1/T4_a0.9_f1: val F1 best 0.887 @ 29, last-3 0.865, 47s, budget used 1.86 h
+2026-11-29 03:56:09 kd_dinov2_vitb14_s1/T4_a0.9_f2: val F1 best 0.876 @ 24, last-3 0.857, 47s, budget used 1.87 h
+2026-11-29 03:56:09 KD HPO dinov2_vitb14 s1: T=4 alpha=0.5
+2026-11-29 03:57:05 runs/S_mnv3_small_ce_s1: val F1 best 0.769 @ 17, last-3 0.737, 57s, budget used 1.89 h
+2026-11-29 03:58:07 runs/S_mnv3_large_ce_s1: val F1 best 0.768 @ 4, last-3 0.713, 61s, budget used 1.91 h
+2026-11-29 03:59:13 runs/S_effnet_b0_ce_s1: val F1 best 0.823 @ 12, last-3 0.794, 66s, budget used 1.92 h
+2026-11-29 04:00:08 runs/S_deit_tiny_ce_s1: val F1 best 0.862 @ 14, last-3 0.816, 55s, budget used 1.94 h
+2026-11-29 04:01:01 runs/S_mnv3_small_kd-cf_convnext_t_in1k_s1: val F1 best 0.830 @ 29, last-3 0.799, 53s, budget used 1.95 h
+2026-11-29 04:02:00 runs/S_mnv3_large_kd-cf_convnext_t_in1k_s1: val F1 best 0.826 @ 22, last-3 0.818, 58s, budget used 1.97 h
+2026-11-29 04:03:03 runs/S_effnet_b0_kd-cf_convnext_t_in1k_s1: val F1 best 0.863 @ 14, last-3 0.841, 63s, budget used 1.99 h
+2026-11-29 04:03:58 runs/S_deit_tiny_kd-cf_convnext_t_in1k_s1: val F1 best 0.865 @ 13, last-3 0.851, 56s, budget used 2.00 h
+2026-11-29 04:04:52 runs/S_mnv3_small_kd-cf_dinov2_vitb14_s1: val F1 best 0.867 @ 26, last-3 0.799, 53s, budget used 2.02 h
+2026-11-29 04:05:50 runs/S_mnv3_large_kd-cf_dinov2_vitb14_s1: val F1 best 0.905 @ 32, last-3 0.884, 58s, budget used 2.03 h
+2026-11-29 04:06:53 runs/S_effnet_b0_kd-cf_dinov2_vitb14_s1: val F1 best 0.848 @ 23, last-3 0.817, 63s, budget used 2.05 h
+2026-11-29 04:07:49 runs/S_deit_tiny_kd-cf_dinov2_vitb14_s1: val F1 best 0.904 @ 17, last-3 0.842, 56s, budget used 2.07 h
+2026-11-29 04:08:42 runs/S_mnv3_small_kd-insample_convnext_t_in1k_s1: val F1 best 0.818 @ 16, last-3 0.750, 53s, budget used 2.08 h
+2026-11-29 04:09:35 runs/S_mnv3_small_kd-insample_dinov2_vitb14_s1: val F1 best 0.859 @ 6, last-3 0.778, 53s, budget used 2.10 h
+2026-11-29 04:10:29 runs/S_mnv3_small_ce_bg_s1: val F1 best 0.886 @ 27, last-3 0.810, 54s, budget used 2.11 h
+2026-11-29 04:11:24 runs/S_mnv3_small_kd-cf_dinov2_vitb14_bg_s1: val F1 best 0.832 @ 21, last-3 0.796, 54s, budget used 2.13 h
+2026-11-29 04:11:24 Split s1 complete
+2026-11-29 04:11:24 Queue complete
+2026-11-29 04:11:24 Campaign start; protocol sha256 3e173e03d9818ef9; code 5fe07512cc63; budget used 2.13 of 14.0 h
+2026-11-29 04:12:24 effnet_b2/t00_f0: val F1 best 0.874 @ 17, last-3 0.853, 60s, budget used 2.14 h
+2026-11-29 04:13:18 effnet_b2/t01_f0: val F1 best 0.878 @ 12, last-3 0.855, 55s, budget used 2.16 h
+2026-11-29 04:14:13 effnet_b2/t02_f0: val F1 best 0.871 @ 13, last-3 0.858, 55s, budget used 2.17 h
+2026-11-29 04:15:08 effnet_b2/t03_f0: val F1 best 0.852 @ 28, last-3 0.838, 55s, budget used 2.19 h
+2026-11-29 04:16:03 effnet_b2/t04_f0: val F1 best 0.826 @ 26, last-3 0.813, 55s, budget used 2.20 h
+2026-11-29 04:16:57 effnet_b2/t05_f0: val F1 best 0.884 @ 14, last-3 0.884, 55s, budget used 2.22 h
+2026-11-29 04:17:52 effnet_b2/t06_f0: val F1 best 0.846 @ 37, last-3 0.839, 55s, budget used 2.23 h
+2026-11-29 04:18:47 effnet_b2/t07_f0: val F1 best 0.769 @ 37, last-3 0.753, 55s, budget used 2.25 h
+2026-11-29 04:19:42 effnet_b2/t05_f1: val F1 best 0.845 @ 17, last-3 0.812, 55s, budget used 2.26 h
+2026-11-29 04:20:38 effnet_b2/t05_f2: val F1 best 0.868 @ 25, last-3 0.850, 56s, budget used 2.28 h
+2026-11-29 04:21:33 effnet_b2/t02_f1: val F1 best 0.806 @ 8, last-3 0.765, 55s, budget used 2.30 h
+2026-11-29 04:22:28 effnet_b2/t02_f2: val F1 best 0.876 @ 9, last-3 0.848, 55s, budget used 2.31 h
+2026-11-29 04:23:22 effnet_b2/t01_f1: val F1 best 0.849 @ 38, last-3 0.843, 55s, budget used 2.33 h
+2026-11-29 04:24:17 effnet_b2/t01_f2: val F1 best 0.854 @ 31, last-3 0.828, 55s, budget used 2.34 h
+2026-11-29 04:25:12 effnet_b2/t00_f1: val F1 best 0.822 @ 25, last-3 0.806, 55s, budget used 2.36 h
+2026-11-29 04:26:07 effnet_b2/t00_f2: val F1 best 0.812 @ 18, last-3 0.778, 55s, budget used 2.37 h
+2026-11-29 04:26:07 HPO effnet_b2: trial 5 {'layer_decay': 1.0, 'lr': 0.0012166811461246706, 'wd': 0.013591308307689684, 'smin': 0.5069556434947902} CV macro-F1 0.849
+2026-11-29 04:27:02 convnext_nano/t00_f0: val F1 best 0.870 @ 6, last-3 0.851, 55s, budget used 2.39 h
+2026-11-29 04:27:46 convnext_nano/t01_f0: val F1 best 0.793 @ 36, last-3 0.786, 44s, budget used 2.40 h
+2026-11-29 04:28:31 convnext_nano/t02_f0: val F1 best 0.878 @ 18, last-3 0.819, 44s, budget used 2.41 h
+2026-11-29 04:29:17 convnext_nano/t03_f0: val F1 best 0.896 @ 23, last-3 0.847, 46s, budget used 2.42 h
+2026-11-29 04:30:01 convnext_nano/t04_f0: val F1 best 0.891 @ 21, last-3 0.885, 45s, budget used 2.44 h
+2026-11-29 04:30:46 convnext_nano/t05_f0: val F1 best 0.734 @ 35, last-3 0.732, 45s, budget used 2.45 h
+2026-11-29 04:31:30 convnext_nano/t06_f0: val F1 best 0.055 @ 14, last-3 0.020, 45s, budget used 2.46 h
+2026-11-29 04:32:15 convnext_nano/t07_f0: val F1 best 0.880 @ 11, last-3 0.867, 45s, budget used 2.47 h
+2026-11-29 04:33:00 convnext_nano/t04_f1: val F1 best 0.860 @ 8, last-3 0.815, 45s, budget used 2.49 h
+2026-11-29 04:33:45 convnext_nano/t04_f2: val F1 best 0.883 @ 25, last-3 0.841, 46s, budget used 2.50 h
+2026-11-29 04:34:30 convnext_nano/t07_f1: val F1 best 0.868 @ 15, last-3 0.863, 45s, budget used 2.51 h
+2026-11-29 04:35:15 convnext_nano/t07_f2: val F1 best 0.886 @ 14, last-3 0.817, 45s, budget used 2.52 h
+2026-11-29 04:36:00 convnext_nano/t00_f1: val F1 best 0.859 @ 8, last-3 0.832, 45s, budget used 2.54 h
+2026-11-29 04:36:44 convnext_nano/t00_f2: val F1 best 0.881 @ 17, last-3 0.858, 45s, budget used 2.55 h
+2026-11-29 04:37:29 convnext_nano/t03_f1: val F1 best 0.872 @ 30, last-3 0.850, 45s, budget used 2.56 h
+2026-11-29 04:38:14 convnext_nano/t03_f2: val F1 best 0.863 @ 34, last-3 0.858, 45s, budget used 2.57 h
+2026-11-29 04:38:14 HPO convnext_nano: trial 3 {'layer_decay': 1.0, 'lr': 0.00031991993980802876, 'wd': 0.0023067524076604094, 'smin': 0.6001437506705739} CV macro-F1 0.852
+2026-11-29 04:39:08 campaign/T_convnext_t_in1k__base_s0: val F1 best 0.940 @ 19, last-3 0.940, 54s, budget used 2.59 h
+2026-11-29 04:40:02 campaign/T_convnext_t_in1k__base_s1: val F1 best 0.828 @ 12, last-3 0.809, 54s, budget used 2.60 h
+2026-11-29 04:40:57 campaign/T_convnext_t_in1k__ls_s0: val F1 best 0.964 @ 27, last-3 0.950, 55s, budget used 2.62 h
+2026-11-29 04:41:51 campaign/T_convnext_t_in1k__ls_s1: val F1 best 0.854 @ 9, last-3 0.832, 54s, budget used 2.63 h
+2026-11-29 04:42:46 campaign/T_convnext_t_in1k__mix_s0: val F1 best 0.934 @ 22, last-3 0.913, 55s, budget used 2.65 h
+2026-11-29 04:43:41 campaign/T_convnext_t_in1k__mix_s1: val F1 best 0.842 @ 12, last-3 0.813, 55s, budget used 2.66 h
+2026-11-29 04:44:36 campaign/T_convnext_t_in1k__ema_s0: val F1 best 0.925 @ 19, last-3 0.913, 55s, budget used 2.68 h
+2026-11-29 04:45:31 campaign/T_convnext_t_in1k__ema_s1: val F1 best 0.878 @ 10, last-3 0.855, 55s, budget used 2.70 h
+2026-11-29 04:46:26 campaign/T_convnext_t_in1k__ls+mix+ema_s0: val F1 best 0.923 @ 16, last-3 0.914, 55s, budget used 2.71 h
+2026-11-29 04:47:21 campaign/T_convnext_t_in1k__ls+mix+ema_s1: val F1 best 0.859 @ 9, last-3 0.833, 55s, budget used 2.73 h
+2026-11-29 04:48:39 campaign/T_convnext_t_in1k__all+long_s0: val F1 best 0.944 @ 37, last-3 0.935, 77s, budget used 2.75 h
+2026-11-29 04:49:56 campaign/T_convnext_t_in1k__all+long_s1: val F1 best 0.883 @ 39, last-3 0.853, 77s, budget used 2.77 h
+2026-11-29 04:49:56 DECISION teacher_recipe/convnext_t_in1k: all+long  base 0.874, ls 0.891, mix 0.863, ema 0.884, ls+mix+ema 0.873, all+long 0.894
+2026-11-29 04:51:07 campaign/T_dinov2_vitb14__base_s0: val F1 best 0.946 @ 18, last-3 0.946, 70s, budget used 2.79 h
+2026-11-29 04:52:18 campaign/T_dinov2_vitb14__base_s1: val F1 best 0.874 @ 19, last-3 0.836, 71s, budget used 2.81 h
+2026-11-29 04:53:30 campaign/T_dinov2_vitb14__ls_s0: val F1 best 0.943 @ 13, last-3 0.943, 72s, budget used 2.83 h
+2026-11-29 04:54:41 campaign/T_dinov2_vitb14__ls_s1: val F1 best 0.887 @ 13, last-3 0.855, 71s, budget used 2.85 h
+2026-11-29 04:55:54 campaign/T_dinov2_vitb14__mix_s0: val F1 best 0.937 @ 12, last-3 0.924, 72s, budget used 2.87 h
+2026-11-29 04:57:06 campaign/T_dinov2_vitb14__mix_s1: val F1 best 0.875 @ 11, last-3 0.787, 71s, budget used 2.89 h
+2026-11-29 04:58:19 campaign/T_dinov2_vitb14__ema_s0: val F1 best 0.928 @ 9, last-3 0.928, 72s, budget used 2.91 h
+2026-11-29 04:59:31 campaign/T_dinov2_vitb14__ema_s1: val F1 best 0.819 @ 5, last-3 0.806, 72s, budget used 2.93 h
+2026-11-29 05:00:44 campaign/T_dinov2_vitb14__ls+mix+ema_s0: val F1 best 0.960 @ 12, last-3 0.933, 72s, budget used 2.95 h
+2026-11-29 05:01:56 campaign/T_dinov2_vitb14__ls+mix+ema_s1: val F1 best 0.842 @ 7, last-3 0.792, 72s, budget used 2.97 h
+2026-11-29 05:03:38 campaign/T_dinov2_vitb14__all+long_s0: val F1 best 0.928 @ 22, last-3 0.916, 101s, budget used 3.00 h
+2026-11-29 05:05:18 campaign/T_dinov2_vitb14__all+long_s1: val F1 best 0.881 @ 3, last-3 0.795, 100s, budget used 3.02 h
+2026-11-29 05:05:18 DECISION teacher_recipe/dinov2_vitb14: ls  base 0.891, ls 0.899, mix 0.856, ema 0.867, ls+mix+ema 0.863, all+long 0.856
+2026-11-29 05:07:47 campaign/T_dinov2_vitl14__base_s0: val F1 best 0.955 @ 18, last-3 0.943, 145s, budget used 3.07 h
+2026-11-29 05:10:03 campaign/T_dinov2_vitl14__base_s1: val F1 best 0.888 @ 9, last-3 0.785, 137s, budget used 3.10 h
+2026-11-29 05:12:26 campaign/T_dinov2_vitl14__ls_s0: val F1 best 0.964 @ 7, last-3 0.943, 139s, budget used 3.14 h
+2026-11-29 05:14:43 campaign/T_dinov2_vitl14__ls_s1: val F1 best 0.876 @ 4, last-3 0.836, 137s, budget used 3.18 h
+2026-11-29 05:17:08 campaign/T_dinov2_vitl14__mix_s0: val F1 best 0.964 @ 19, last-3 0.928, 141s, budget used 3.22 h
+2026-11-29 05:19:28 campaign/T_dinov2_vitl14__mix_s1: val F1 best 0.853 @ 15, last-3 0.782, 140s, budget used 3.26 h
+2026-11-29 05:21:53 campaign/T_dinov2_vitl14__ema_s0: val F1 best 0.955 @ 14, last-3 0.928, 142s, budget used 3.30 h
+2026-11-29 05:24:14 campaign/T_dinov2_vitl14__ema_s1: val F1 best 0.897 @ 11, last-3 0.821, 141s, budget used 3.34 h
+2026-11-29 05:26:42 campaign/T_dinov2_vitl14__ls+mix+ema_s0: val F1 best 0.951 @ 15, last-3 0.943, 144s, budget used 3.38 h
+2026-11-29 05:29:04 campaign/T_dinov2_vitl14__ls+mix+ema_s1: val F1 best 0.862 @ 26, last-3 0.832, 143s, budget used 3.42 h
+2026-11-29 05:32:27 campaign/T_dinov2_vitl14__all+long_s0: val F1 best 0.964 @ 8, last-3 0.955, 199s, budget used 3.48 h
+2026-11-29 05:35:43 campaign/T_dinov2_vitl14__all+long_s1: val F1 best 0.864 @ 21, last-3 0.853, 196s, budget used 3.53 h
+2026-11-29 05:35:43 DECISION teacher_recipe/dinov2_vitl14: all+long  base 0.864, ls 0.890, mix 0.855, ema 0.875, ls+mix+ema 0.888, all+long 0.904
+2026-11-29 05:37:08 campaign/T_convnext_s_in22k__base_s0: val F1 best 0.973 @ 13, last-3 0.955, 84s, budget used 3.56 h
+2026-11-29 05:38:31 campaign/T_convnext_s_in22k__base_s1: val F1 best 0.902 @ 5, last-3 0.902, 82s, budget used 3.58 h
+2026-11-29 05:39:54 campaign/T_convnext_s_in22k__ls_s0: val F1 best 0.937 @ 12, last-3 0.906, 83s, budget used 3.60 h
+2026-11-29 05:41:17 campaign/T_convnext_s_in22k__ls_s1: val F1 best 0.905 @ 9, last-3 0.852, 83s, budget used 3.62 h
+2026-11-29 05:42:41 campaign/T_convnext_s_in22k__mix_s0: val F1 best 0.964 @ 21, last-3 0.955, 83s, budget used 3.65 h
+2026-11-29 05:44:04 campaign/T_convnext_s_in22k__mix_s1: val F1 best 0.904 @ 18, last-3 0.843, 83s, budget used 3.67 h
+2026-11-29 05:45:28 campaign/T_convnext_s_in22k__ema_s0: val F1 best 0.937 @ 5, last-3 0.937, 83s, budget used 3.69 h
+2026-11-29 05:46:52 campaign/T_convnext_s_in22k__ema_s1: val F1 best 0.872 @ 8, last-3 0.872, 83s, budget used 3.72 h
+2026-11-29 05:48:16 campaign/T_convnext_s_in22k__ls+mix+ema_s0: val F1 best 0.951 @ 11, last-3 0.928, 84s, budget used 3.74 h
+2026-11-29 05:49:41 campaign/T_convnext_s_in22k__ls+mix+ema_s1: val F1 best 0.897 @ 12, last-3 0.804, 85s, budget used 3.76 h
+2026-11-29 05:51:38 campaign/T_convnext_s_in22k__all+long_s0: val F1 best 0.943 @ 24, last-3 0.938, 117s, budget used 3.80 h
+2026-11-29 05:53:35 campaign/T_convnext_s_in22k__all+long_s1: val F1 best 0.889 @ 11, last-3 0.863, 117s, budget used 3.83 h
+2026-11-29 05:53:35 DECISION teacher_recipe/convnext_s_in22k: base  base 0.929, ls 0.879, mix 0.899, ema 0.904, ls+mix+ema 0.866, all+long 0.901
+2026-11-29 05:53:35 Teacher pool ['convnext_t_in1k', 'dinov2_vitb14', 'dinov2_vitl14', 'convnext_s_in22k']; lead convnext_s_in22k; validation scores convnext_t_in1k 0.894, dinov2_vitb14 0.899, dinov2_vitl14 0.904, convnext_s_in22k 0.929
+2026-11-29 05:54:55 campaign/T_convnext_t_in1k__all+long_s0_f0: val F1 best 0.923 @ 24, last-3 0.900, 79s, budget used 3.85 h
+2026-11-29 05:56:14 campaign/T_convnext_t_in1k__all+long_s0_f1: val F1 best 0.911 @ 24, last-3 0.898, 80s, budget used 3.87 h
+2026-11-29 05:57:33 campaign/T_convnext_t_in1k__all+long_s0_f2: val F1 best 0.898 @ 15, last-3 0.898, 79s, budget used 3.90 h
+2026-11-29 05:58:35 campaign/T_dinov2_vitb14__ls_s0_f0: val F1 best 0.943 @ 11, last-3 0.919, 62s, budget used 3.91 h
+2026-11-29 05:59:37 campaign/T_dinov2_vitb14__ls_s0_f1: val F1 best 0.935 @ 22, last-3 0.926, 62s, budget used 3.93 h
+2026-11-29 06:00:39 campaign/T_dinov2_vitb14__ls_s0_f2: val F1 best 0.942 @ 7, last-3 0.914, 62s, budget used 3.95 h
+2026-11-29 06:03:01 campaign/T_dinov2_vitl14__all+long_s0_f0: val F1 best 0.937 @ 12, last-3 0.921, 143s, budget used 3.99 h
+2026-11-29 06:05:24 campaign/T_dinov2_vitl14__all+long_s0_f1: val F1 best 0.898 @ 29, last-3 0.890, 143s, budget used 4.03 h
+2026-11-29 06:07:47 campaign/T_dinov2_vitl14__all+long_s0_f2: val F1 best 0.943 @ 8, last-3 0.943, 143s, budget used 4.07 h
+2026-11-29 06:08:47 campaign/T_convnext_s_in22k__base_s0_f0: val F1 best 0.947 @ 6, last-3 0.907, 60s, budget used 4.08 h
+2026-11-29 06:09:47 campaign/T_convnext_s_in22k__base_s0_f1: val F1 best 0.913 @ 12, last-3 0.908, 60s, budget used 4.10 h
+2026-11-29 06:10:48 campaign/T_convnext_s_in22k__base_s0_f2: val F1 best 0.939 @ 5, last-3 0.932, 60s, budget used 4.12 h
+2026-11-29 06:12:08 campaign/T_convnext_t_in1k__all+long_s1_f0: val F1 best 0.872 @ 19, last-3 0.845, 80s, budget used 4.14 h
+2026-11-29 06:13:28 campaign/T_convnext_t_in1k__all+long_s1_f1: val F1 best 0.827 @ 19, last-3 0.764, 80s, budget used 4.16 h
+2026-11-29 06:14:48 campaign/T_convnext_t_in1k__all+long_s1_f2: val F1 best 0.852 @ 8, last-3 0.829, 80s, budget used 4.18 h
+2026-11-29 06:15:50 campaign/T_dinov2_vitb14__ls_s1_f0: val F1 best 0.904 @ 13, last-3 0.878, 62s, budget used 4.20 h
+2026-11-29 06:16:52 campaign/T_dinov2_vitb14__ls_s1_f1: val F1 best 0.803 @ 23, last-3 0.803, 62s, budget used 4.22 h
+2026-11-29 06:17:53 campaign/T_dinov2_vitb14__ls_s1_f2: val F1 best 0.856 @ 4, last-3 0.784, 62s, budget used 4.23 h
+2026-11-29 06:20:16 campaign/T_dinov2_vitl14__all+long_s1_f0: val F1 best 0.897 @ 5, last-3 0.858, 142s, budget used 4.27 h
+2026-11-29 06:22:37 campaign/T_dinov2_vitl14__all+long_s1_f1: val F1 best 0.842 @ 10, last-3 0.814, 141s, budget used 4.31 h
+2026-11-29 06:24:57 campaign/T_dinov2_vitl14__all+long_s1_f2: val F1 best 0.823 @ 3, last-3 0.779, 141s, budget used 4.35 h
+2026-11-29 06:25:55 campaign/T_convnext_s_in22k__base_s1_f0: val F1 best 0.929 @ 14, last-3 0.885, 57s, budget used 4.37 h
+2026-11-29 06:26:52 campaign/T_convnext_s_in22k__base_s1_f1: val F1 best 0.813 @ 10, last-3 0.801, 57s, budget used 4.38 h
+2026-11-29 06:27:48 campaign/T_convnext_s_in22k__base_s1_f2: val F1 best 0.844 @ 2, last-3 0.769, 57s, budget used 4.40 h
+2026-11-29 06:29:28 campaign/T_convnext_t_in1k__all+long_s2: val F1 best 0.920 @ 15, last-3 0.840, 99s, budget used 4.43 h
+2026-11-29 06:30:43 campaign/T_convnext_t_in1k__all+long_s2_f0: val F1 best 0.934 @ 12, last-3 0.871, 75s, budget used 4.45 h
+2026-11-29 06:31:58 campaign/T_convnext_t_in1k__all+long_s2_f1: val F1 best 0.917 @ 8, last-3 0.891, 75s, budget used 4.47 h
+2026-11-29 06:33:14 campaign/T_convnext_t_in1k__all+long_s2_f2: val F1 best 0.939 @ 13, last-3 0.909, 76s, budget used 4.49 h
+2026-11-29 06:34:36 campaign/T_dinov2_vitb14__ls_s2: val F1 best 0.908 @ 4, last-3 0.845, 81s, budget used 4.51 h
+2026-11-29 06:35:35 campaign/T_dinov2_vitb14__ls_s2_f0: val F1 best 0.938 @ 20, last-3 0.922, 59s, budget used 4.53 h
+2026-11-29 06:36:33 campaign/T_dinov2_vitb14__ls_s2_f1: val F1 best 0.914 @ 16, last-3 0.866, 59s, budget used 4.55 h
+2026-11-29 06:37:32 campaign/T_dinov2_vitb14__ls_s2_f2: val F1 best 0.926 @ 9, last-3 0.891, 58s, budget used 4.56 h
+2026-11-29 06:40:52 campaign/T_dinov2_vitl14__all+long_s2: val F1 best 0.930 @ 8, last-3 0.869, 200s, budget used 4.62 h
+2026-11-29 06:43:14 campaign/T_dinov2_vitl14__all+long_s2_f0: val F1 best 0.954 @ 28, last-3 0.935, 142s, budget used 4.66 h
+2026-11-29 06:45:36 campaign/T_dinov2_vitl14__all+long_s2_f1: val F1 best 0.919 @ 23, last-3 0.882, 142s, budget used 4.70 h
+2026-11-29 06:48:00 campaign/T_dinov2_vitl14__all+long_s2_f2: val F1 best 0.938 @ 17, last-3 0.922, 143s, budget used 4.74 h
+2026-11-29 06:49:19 campaign/T_convnext_s_in22k__base_s2: val F1 best 0.941 @ 5, last-3 0.852, 79s, budget used 4.76 h
+2026-11-29 06:50:15 campaign/T_convnext_s_in22k__base_s2_f0: val F1 best 0.891 @ 6, last-3 0.822, 56s, budget used 4.77 h
+2026-11-29 06:51:12 campaign/T_convnext_s_in22k__base_s2_f1: val F1 best 0.943 @ 4, last-3 0.858, 56s, budget used 4.79 h
+2026-11-29 06:52:08 campaign/T_convnext_s_in22k__base_s2_f2: val F1 best 0.934 @ 19, last-3 0.834, 57s, budget used 4.81 h
+2026-11-29 06:53:46 campaign/T_convnext_t_in1k__all+long_s3: val F1 best 0.878 @ 23, last-3 0.850, 98s, budget used 4.83 h
+2026-11-29 06:55:01 campaign/T_convnext_t_in1k__all+long_s3_f0: val F1 best 0.897 @ 15, last-3 0.854, 75s, budget used 4.85 h
+2026-11-29 06:56:16 campaign/T_convnext_t_in1k__all+long_s3_f1: val F1 best 0.880 @ 21, last-3 0.839, 75s, budget used 4.87 h
+2026-11-29 06:57:31 campaign/T_convnext_t_in1k__all+long_s3_f2: val F1 best 0.838 @ 36, last-3 0.812, 75s, budget used 4.90 h
+2026-11-29 06:58:53 campaign/T_dinov2_vitb14__ls_s3: val F1 best 0.902 @ 20, last-3 0.850, 82s, budget used 4.92 h
+2026-11-29 06:59:51 campaign/T_dinov2_vitb14__ls_s3_f0: val F1 best 0.873 @ 8, last-3 0.838, 58s, budget used 4.93 h
+2026-11-29 07:00:50 campaign/T_dinov2_vitb14__ls_s3_f1: val F1 best 0.901 @ 11, last-3 0.878, 59s, budget used 4.95 h
+2026-11-29 07:01:48 campaign/T_dinov2_vitb14__ls_s3_f2: val F1 best 0.830 @ 6, last-3 0.809, 58s, budget used 4.97 h
+2026-11-29 07:05:11 campaign/T_dinov2_vitl14__all+long_s3: val F1 best 0.902 @ 14, last-3 0.894, 203s, budget used 5.02 h
+2026-11-29 07:07:36 campaign/T_dinov2_vitl14__all+long_s3_f0: val F1 best 0.893 @ 25, last-3 0.851, 145s, budget used 5.06 h
+2026-11-29 07:10:00 campaign/T_dinov2_vitl14__all+long_s3_f1: val F1 best 0.926 @ 18, last-3 0.926, 144s, budget used 5.10 h
+2026-11-29 07:12:22 campaign/T_dinov2_vitl14__all+long_s3_f2: val F1 best 0.872 @ 12, last-3 0.812, 143s, budget used 5.14 h
+2026-11-29 07:13:46 campaign/T_convnext_s_in22k__base_s3: val F1 best 0.896 @ 5, last-3 0.875, 84s, budget used 5.17 h
+2026-11-29 07:14:46 campaign/T_convnext_s_in22k__base_s3_f0: val F1 best 0.920 @ 19, last-3 0.875, 61s, budget used 5.18 h
+2026-11-29 07:15:47 campaign/T_convnext_s_in22k__base_s3_f1: val F1 best 0.897 @ 15, last-3 0.894, 61s, budget used 5.20 h
+2026-11-29 07:16:47 campaign/T_convnext_s_in22k__base_s3_f2: val F1 best 0.871 @ 6, last-3 0.769, 60s, budget used 5.22 h
+2026-11-29 07:18:30 campaign/T_convnext_t_in1k__all+long_s4: val F1 best 0.897 @ 10, last-3 0.851, 103s, budget used 5.24 h
+2026-11-29 07:19:49 campaign/T_convnext_t_in1k__all+long_s4_f0: val F1 best 0.872 @ 16, last-3 0.847, 79s, budget used 5.27 h
+2026-11-29 07:21:08 campaign/T_convnext_t_in1k__all+long_s4_f1: val F1 best 0.878 @ 45, last-3 0.870, 79s, budget used 5.29 h
+2026-11-29 07:22:26 campaign/T_convnext_t_in1k__all+long_s4_f2: val F1 best 0.887 @ 32, last-3 0.881, 79s, budget used 5.31 h
+2026-11-29 07:23:51 campaign/T_dinov2_vitb14__ls_s4: val F1 best 0.867 @ 23, last-3 0.836, 85s, budget used 5.33 h
+2026-11-29 07:24:52 campaign/T_dinov2_vitb14__ls_s4_f0: val F1 best 0.877 @ 12, last-3 0.868, 61s, budget used 5.35 h
+2026-11-29 07:25:53 campaign/T_dinov2_vitb14__ls_s4_f1: val F1 best 0.860 @ 19, last-3 0.839, 61s, budget used 5.37 h
+2026-11-29 07:26:55 campaign/T_dinov2_vitb14__ls_s4_f2: val F1 best 0.869 @ 13, last-3 0.851, 61s, budget used 5.39 h
+2026-11-29 07:30:16 campaign/T_dinov2_vitl14__all+long_s4: val F1 best 0.882 @ 14, last-3 0.869, 201s, budget used 5.44 h
+2026-11-29 07:32:40 campaign/T_dinov2_vitl14__all+long_s4_f0: val F1 best 0.871 @ 12, last-3 0.869, 144s, budget used 5.48 h
+2026-11-29 07:35:04 campaign/T_dinov2_vitl14__all+long_s4_f1: val F1 best 0.877 @ 28, last-3 0.865, 144s, budget used 5.52 h
+2026-11-29 07:37:26 campaign/T_dinov2_vitl14__all+long_s4_f2: val F1 best 0.894 @ 5, last-3 0.871, 143s, budget used 5.56 h
+2026-11-29 07:38:51 campaign/T_convnext_s_in22k__base_s4: val F1 best 0.901 @ 6, last-3 0.868, 84s, budget used 5.58 h
+2026-11-29 07:39:51 campaign/T_convnext_s_in22k__base_s4_f0: val F1 best 0.882 @ 8, last-3 0.882, 61s, budget used 5.60 h
+2026-11-29 07:40:52 campaign/T_convnext_s_in22k__base_s4_f1: val F1 best 0.909 @ 10, last-3 0.909, 61s, budget used 5.62 h
+2026-11-29 07:41:53 campaign/T_convnext_s_in22k__base_s4_f2: val F1 best 0.893 @ 16, last-3 0.885, 61s, budget used 5.63 h
+2026-11-29 07:43:16 campaign/S_mnv3_small_ce[base]_s0: val F1 best 0.954 @ 16, last-3 0.932, 83s, budget used 5.66 h
+2026-11-29 07:44:38 campaign/S_mnv3_small_ce[base]_s1: val F1 best 0.780 @ 16, last-3 0.742, 82s, budget used 5.68 h
+2026-11-29 07:46:02 campaign/S_mnv3_small_ce[ls]_s0: val F1 best 0.922 @ 31, last-3 0.906, 83s, budget used 5.70 h
+2026-11-29 07:47:24 campaign/S_mnv3_small_ce[ls]_s1: val F1 best 0.775 @ 8, last-3 0.744, 83s, budget used 5.73 h
+2026-11-29 07:48:47 campaign/S_mnv3_small_ce[mix]_s0: val F1 best 0.946 @ 28, last-3 0.937, 83s, budget used 5.75 h
+2026-11-29 07:50:10 campaign/S_mnv3_small_ce[mix]_s1: val F1 best 0.805 @ 21, last-3 0.750, 83s, budget used 5.77 h
+2026-11-29 07:51:34 campaign/S_mnv3_small_ce[ema]_s0: val F1 best 0.958 @ 14, last-3 0.937, 84s, budget used 5.80 h
+2026-11-29 07:52:58 campaign/S_mnv3_small_ce[ema]_s1: val F1 best 0.822 @ 14, last-3 0.791, 84s, budget used 5.82 h
+2026-11-29 07:54:23 campaign/S_mnv3_small_ce[ls+mix+ema]_s0: val F1 best 0.943 @ 19, last-3 0.929, 84s, budget used 5.84 h
+2026-11-29 07:55:47 campaign/S_mnv3_small_ce[ls+mix+ema]_s1: val F1 best 0.813 @ 23, last-3 0.766, 84s, budget used 5.87 h
+2026-11-29 07:57:46 campaign/S_mnv3_small_ce[all+long]_s0: val F1 best 0.962 @ 15, last-3 0.928, 119s, budget used 5.90 h
+2026-11-29 07:59:46 campaign/S_mnv3_small_ce[all+long]_s1: val F1 best 0.865 @ 19, last-3 0.803, 120s, budget used 5.93 h
+2026-11-29 07:59:46 DECISION student_recipe/mnv3_small: all+long  base 0.837, ls 0.825, mix 0.843, ema 0.864, ls+mix+ema 0.848, all+long 0.865
+2026-11-29 08:01:14 campaign/S_mnv3_large_ce[base]_s0: val F1 best 0.926 @ 9, last-3 0.905, 88s, budget used 5.96 h
+2026-11-29 08:02:41 campaign/S_mnv3_large_ce[base]_s1: val F1 best 0.797 @ 14, last-3 0.731, 87s, budget used 5.98 h
+2026-11-29 08:04:09 campaign/S_mnv3_large_ce[ls]_s0: val F1 best 0.914 @ 10, last-3 0.899, 88s, budget used 6.01 h
+2026-11-29 08:05:37 campaign/S_mnv3_large_ce[ls]_s1: val F1 best 0.788 @ 15, last-3 0.763, 88s, budget used 6.03 h
+2026-11-29 08:07:05 campaign/S_mnv3_large_ce[mix]_s0: val F1 best 0.918 @ 31, last-3 0.879, 88s, budget used 6.05 h
+2026-11-29 08:08:33 campaign/S_mnv3_large_ce[mix]_s1: val F1 best 0.812 @ 18, last-3 0.735, 88s, budget used 6.08 h
+2026-11-29 08:10:01 campaign/S_mnv3_large_ce[ema]_s0: val F1 best 0.935 @ 18, last-3 0.914, 88s, budget used 6.10 h
+2026-11-29 08:11:29 campaign/S_mnv3_large_ce[ema]_s1: val F1 best 0.820 @ 2, last-3 0.755, 88s, budget used 6.13 h
+2026-11-29 08:12:58 campaign/S_mnv3_large_ce[ls+mix+ema]_s0: val F1 best 0.946 @ 37, last-3 0.933, 88s, budget used 6.15 h
+2026-11-29 08:14:26 campaign/S_mnv3_large_ce[ls+mix+ema]_s1: val F1 best 0.806 @ 8, last-3 0.790, 88s, budget used 6.18 h
+2026-11-29 08:16:31 campaign/S_mnv3_large_ce[all+long]_s0: val F1 best 0.923 @ 31, last-3 0.923, 125s, budget used 6.21 h
+2026-11-29 08:18:37 campaign/S_mnv3_large_ce[all+long]_s1: val F1 best 0.865 @ 29, last-3 0.802, 125s, budget used 6.25 h
+2026-11-29 08:18:37 DECISION student_recipe/mnv3_large: all+long  base 0.818, ls 0.831, mix 0.807, ema 0.834, ls+mix+ema 0.862, all+long 0.863
+2026-11-29 08:20:10 campaign/S_effnet_b0_ce[base]_s0: val F1 best 0.942 @ 23, last-3 0.915, 93s, budget used 6.27 h
+2026-11-29 08:21:43 campaign/S_effnet_b0_ce[base]_s1: val F1 best 0.801 @ 14, last-3 0.729, 93s, budget used 6.30 h
+2026-11-29 08:23:16 campaign/S_effnet_b0_ce[ls]_s0: val F1 best 0.937 @ 33, last-3 0.926, 93s, budget used 6.32 h
+2026-11-29 08:24:49 campaign/S_effnet_b0_ce[ls]_s1: val F1 best 0.806 @ 7, last-3 0.746, 93s, budget used 6.35 h
+2026-11-29 08:26:22 campaign/S_effnet_b0_ce[mix]_s0: val F1 best 0.940 @ 21, last-3 0.909, 93s, budget used 6.38 h
+2026-11-29 08:27:54 campaign/S_effnet_b0_ce[mix]_s1: val F1 best 0.813 @ 12, last-3 0.770, 93s, budget used 6.40 h
+2026-11-29 08:29:28 campaign/S_effnet_b0_ce[ema]_s0: val F1 best 0.951 @ 36, last-3 0.943, 94s, budget used 6.43 h
+2026-11-29 08:31:01 campaign/S_effnet_b0_ce[ema]_s1: val F1 best 0.808 @ 13, last-3 0.715, 94s, budget used 6.45 h
+2026-11-29 08:32:35 campaign/S_effnet_b0_ce[ls+mix+ema]_s0: val F1 best 0.935 @ 9, last-3 0.915, 94s, budget used 6.48 h
+2026-11-29 08:34:08 campaign/S_effnet_b0_ce[ls+mix+ema]_s1: val F1 best 0.795 @ 21, last-3 0.783, 93s, budget used 6.51 h
+2026-11-29 08:36:22 campaign/S_effnet_b0_ce[all+long]_s0: val F1 best 0.935 @ 23, last-3 0.914, 134s, budget used 6.54 h
+2026-11-29 08:38:35 campaign/S_effnet_b0_ce[all+long]_s1: val F1 best 0.852 @ 8, last-3 0.802, 133s, budget used 6.58 h
+2026-11-29 08:38:35 DECISION student_recipe/effnet_b0: all+long  base 0.822, ls 0.836, mix 0.839, ema 0.829, ls+mix+ema 0.849, all+long 0.858
+2026-11-29 08:40:01 campaign/S_deit_tiny_ce[base]_s0: val F1 best 0.951 @ 28, last-3 0.943, 85s, budget used 6.60 h
+2026-11-29 08:41:26 campaign/S_deit_tiny_ce[base]_s1: val F1 best 0.885 @ 4, last-3 0.796, 85s, budget used 6.63 h
+2026-11-29 08:42:51 campaign/S_deit_tiny_ce[ls]_s0: val F1 best 0.951 @ 5, last-3 0.920, 85s, budget used 6.65 h
+2026-11-29 08:44:16 campaign/S_deit_tiny_ce[ls]_s1: val F1 best 0.816 @ 9, last-3 0.813, 85s, budget used 6.67 h
+2026-11-29 08:45:42 campaign/S_deit_tiny_ce[mix]_s0: val F1 best 0.943 @ 20, last-3 0.920, 85s, budget used 6.70 h
+2026-11-29 08:47:07 campaign/S_deit_tiny_ce[mix]_s1: val F1 best 0.880 @ 17, last-3 0.797, 85s, budget used 6.72 h
+2026-11-29 08:48:33 campaign/S_deit_tiny_ce[ema]_s0: val F1 best 0.949 @ 21, last-3 0.949, 86s, budget used 6.75 h
+2026-11-29 08:49:59 campaign/S_deit_tiny_ce[ema]_s1: val F1 best 0.848 @ 7, last-3 0.784, 86s, budget used 6.77 h
+2026-11-29 08:51:26 campaign/S_deit_tiny_ce[ls+mix+ema]_s0: val F1 best 0.937 @ 10, last-3 0.914, 86s, budget used 6.79 h
+2026-11-29 08:52:52 campaign/S_deit_tiny_ce[ls+mix+ema]_s1: val F1 best 0.869 @ 8, last-3 0.805, 86s, budget used 6.82 h
+2026-11-29 08:54:55 campaign/S_deit_tiny_ce[all+long]_s0: val F1 best 0.951 @ 10, last-3 0.936, 123s, budget used 6.85 h
+2026-11-29 08:56:58 campaign/S_deit_tiny_ce[all+long]_s1: val F1 best 0.875 @ 8, last-3 0.812, 123s, budget used 6.89 h
+2026-11-29 08:56:58 DECISION student_recipe/deit_tiny: base  base 0.870, ls 0.867, mix 0.859, ema 0.866, ls+mix+ema 0.859, all+long 0.874
+2026-11-29 08:58:44 campaign/S_effnet_b2_ce[base]_s0: val F1 best 0.955 @ 40, last-3 0.945, 106s, budget used 6.92 h
+2026-11-29 09:00:28 campaign/S_effnet_b2_ce[base]_s1: val F1 best 0.836 @ 19, last-3 0.756, 104s, budget used 6.94 h
+2026-11-29 09:02:09 campaign/S_effnet_b2_ce[ls]_s0: val F1 best 0.927 @ 28, last-3 0.914, 100s, budget used 6.97 h
+2026-11-29 09:03:48 campaign/S_effnet_b2_ce[ls]_s1: val F1 best 0.825 @ 6, last-3 0.758, 100s, budget used 7.00 h
+2026-11-29 09:05:28 campaign/S_effnet_b2_ce[mix]_s0: val F1 best 0.943 @ 31, last-3 0.919, 100s, budget used 7.03 h
+2026-11-29 09:07:08 campaign/S_effnet_b2_ce[mix]_s1: val F1 best 0.841 @ 12, last-3 0.805, 100s, budget used 7.06 h
+2026-11-29 09:08:49 campaign/S_effnet_b2_ce[ema]_s0: val F1 best 0.964 @ 29, last-3 0.964, 101s, budget used 7.08 h
+2026-11-29 09:10:30 campaign/S_effnet_b2_ce[ema]_s1: val F1 best 0.821 @ 25, last-3 0.809, 101s, budget used 7.11 h
+2026-11-29 09:12:11 campaign/S_effnet_b2_ce[ls+mix+ema]_s0: val F1 best 0.941 @ 16, last-3 0.912, 101s, budget used 7.14 h
+2026-11-29 09:13:52 campaign/S_effnet_b2_ce[ls+mix+ema]_s1: val F1 best 0.847 @ 30, last-3 0.831, 101s, budget used 7.17 h
+2026-11-29 09:16:16 campaign/S_effnet_b2_ce[all+long]_s0: val F1 best 0.951 @ 22, last-3 0.894, 144s, budget used 7.21 h
+2026-11-29 09:18:40 campaign/S_effnet_b2_ce[all+long]_s1: val F1 best 0.846 @ 11, last-3 0.804, 144s, budget used 7.25 h
+2026-11-29 09:18:40 DECISION student_recipe/effnet_b2: ema  base 0.850, ls 0.836, mix 0.862, ema 0.886, ls+mix+ema 0.872, all+long 0.849
+2026-11-29 09:20:08 campaign/S_convnext_nano_ce[base]_s0: val F1 best 0.955 @ 21, last-3 0.951, 87s, budget used 7.27 h
+2026-11-29 09:21:34 campaign/S_convnext_nano_ce[base]_s1: val F1 best 0.860 @ 12, last-3 0.809, 86s, budget used 7.30 h
+2026-11-29 09:22:57 campaign/S_convnext_nano_ce[ls]_s0: val F1 best 0.973 @ 26, last-3 0.947, 83s, budget used 7.32 h
+2026-11-29 09:24:20 campaign/S_convnext_nano_ce[ls]_s1: val F1 best 0.883 @ 24, last-3 0.853, 83s, budget used 7.34 h
+2026-11-29 09:25:43 campaign/S_convnext_nano_ce[mix]_s0: val F1 best 0.960 @ 18, last-3 0.928, 83s, budget used 7.37 h
+2026-11-29 09:27:06 campaign/S_convnext_nano_ce[mix]_s1: val F1 best 0.896 @ 22, last-3 0.872, 83s, budget used 7.39 h
+2026-11-29 09:28:29 campaign/S_convnext_nano_ce[ema]_s0: val F1 best 0.951 @ 16, last-3 0.926, 83s, budget used 7.41 h
+2026-11-29 09:29:53 campaign/S_convnext_nano_ce[ema]_s1: val F1 best 0.888 @ 2, last-3 0.833, 83s, budget used 7.43 h
+2026-11-29 09:31:16 campaign/S_convnext_nano_ce[ls+mix+ema]_s0: val F1 best 0.943 @ 33, last-3 0.929, 83s, budget used 7.46 h
+2026-11-29 09:32:39 campaign/S_convnext_nano_ce[ls+mix+ema]_s1: val F1 best 0.834 @ 4, last-3 0.770, 83s, budget used 7.48 h
+2026-11-29 09:34:38 campaign/S_convnext_nano_ce[all+long]_s0: val F1 best 0.929 @ 11, last-3 0.920, 118s, budget used 7.51 h
+2026-11-29 09:36:36 campaign/S_convnext_nano_ce[all+long]_s1: val F1 best 0.895 @ 8, last-3 0.853, 118s, budget used 7.55 h
+2026-11-29 09:36:36 DECISION student_recipe/convnext_nano: ls  base 0.880, ls 0.900, mix 0.900, ema 0.879, ls+mix+ema 0.849, all+long 0.886
+2026-11-29 09:38:32 campaign/S_mnv3_small_kl[all+long]_from_convnext_s_in22k__base_s0: val F1 best 0.955 @ 35, last-3 0.922, 116s, budget used 7.58 h
+2026-11-29 09:40:27 campaign/S_mnv3_small_kl[all+long]_from_convnext_s_in22k__base_s1: val F1 best 0.821 @ 28, last-3 0.791, 116s, budget used 7.61 h
+2026-11-29 09:42:29 campaign/S_mnv3_large_kl[all+long]_from_convnext_s_in22k__base_s0: val F1 best 0.940 @ 6, last-3 0.925, 122s, budget used 7.64 h
+2026-11-29 09:44:32 campaign/S_mnv3_large_kl[all+long]_from_convnext_s_in22k__base_s1: val F1 best 0.815 @ 46, last-3 0.807, 122s, budget used 7.68 h
+2026-11-29 09:46:41 campaign/S_effnet_b0_kl[all+long]_from_convnext_s_in22k__base_s0: val F1 best 0.961 @ 29, last-3 0.923, 130s, budget used 7.71 h
+2026-11-29 09:48:51 campaign/S_effnet_b0_kl[all+long]_from_convnext_s_in22k__base_s1: val F1 best 0.893 @ 19, last-3 0.845, 130s, budget used 7.75 h
+2026-11-29 09:50:14 campaign/S_deit_tiny_kl[base]_from_convnext_s_in22k__base_s0: val F1 best 0.963 @ 7, last-3 0.940, 82s, budget used 7.77 h
+2026-11-29 09:51:36 campaign/S_deit_tiny_kl[base]_from_convnext_s_in22k__base_s1: val F1 best 0.883 @ 35, last-3 0.852, 83s, budget used 7.80 h
+2026-11-29 09:53:17 campaign/S_effnet_b2_kl[ema]_from_convnext_s_in22k__base_s0: val F1 best 0.937 @ 9, last-3 0.896, 101s, budget used 7.82 h
+2026-11-29 09:54:59 campaign/S_effnet_b2_kl[ema]_from_convnext_s_in22k__base_s1: val F1 best 0.866 @ 40, last-3 0.839, 101s, budget used 7.85 h
+2026-11-29 09:56:22 campaign/S_convnext_nano_kl[ls]_from_convnext_s_in22k__base_s0: val F1 best 0.951 @ 3, last-3 0.928, 83s, budget used 7.88 h
+2026-11-29 09:57:45 campaign/S_convnext_nano_kl[ls]_from_convnext_s_in22k__base_s1: val F1 best 0.897 @ 15, last-3 0.810, 83s, budget used 7.90 h
+2026-11-29 09:58:56 Device: NVIDIA A100-SXM4-40GB | profile: full | results: /content/fd/full
+2026-11-29 09:59:07 Cached 924 crops; 342 with a solid background
+2026-11-29 09:59:07 Queue start; budget used so far 2.57 of 14.0 h
+2026-11-29 09:59:07 Split s0 complete
+2026-11-29 09:59:07 Split s1 complete
+2026-11-29 09:59:07 Queue complete
+2026-11-29 09:59:07 Campaign start; protocol sha256 3e173e03d9818ef9; code 5fe07512cc63; budget used 7.89 of 14.0 h
+2026-11-29 09:59:07 DECISION teacher_recipe/convnext_t_in1k: all+long  base 0.874, ls 0.891, mix 0.863, ema 0.884, ls+mix+ema 0.873, all+long 0.894
+2026-11-29 09:59:07 DECISION teacher_recipe/dinov2_vitb14: ls  base 0.891, ls 0.899, mix 0.856, ema 0.867, ls+mix+ema 0.863, all+long 0.856
+2026-11-29 09:59:07 DECISION teacher_recipe/dinov2_vitl14: all+long  base 0.864, ls 0.890, mix 0.855, ema 0.875, ls+mix+ema 0.888, all+long 0.904
+2026-11-29 09:59:07 DECISION teacher_recipe/convnext_s_in22k: base  base 0.929, ls 0.879, mix 0.899, ema 0.904, ls+mix+ema 0.866, all+long 0.901
+2026-11-29 09:59:07 Teacher pool ['convnext_t_in1k', 'dinov2_vitb14', 'dinov2_vitl14', 'convnext_s_in22k']; lead convnext_s_in22k; validation scores convnext_t_in1k 0.894, dinov2_vitb14 0.899, dinov2_vitl14 0.904, convnext_s_in22k 0.929
+2026-11-29 09:59:07 DECISION student_recipe/mnv3_small: all+long  base 0.837, ls 0.825, mix 0.843, ema 0.864, ls+mix+ema 0.848, all+long 0.865
+2026-11-29 09:59:07 DECISION student_recipe/mnv3_large: all+long  base 0.818, ls 0.831, mix 0.807, ema 0.834, ls+mix+ema 0.862, all+long 0.863
+2026-11-29 09:59:07 DECISION student_recipe/effnet_b0: all+long  base 0.822, ls 0.836, mix 0.839, ema 0.829, ls+mix+ema 0.849, all+long 0.858
+2026-11-29 09:59:07 DECISION student_recipe/deit_tiny: base  base 0.870, ls 0.867, mix 0.859, ema 0.866, ls+mix+ema 0.859, all+long 0.874
+2026-11-29 09:59:07 DECISION student_recipe/effnet_b2: ema  base 0.850, ls 0.836, mix 0.862, ema 0.886, ls+mix+ema 0.872, all+long 0.849
+2026-11-29 09:59:08 DECISION student_recipe/convnext_nano: ls  base 0.880, ls 0.900, mix 0.900, ema 0.879, ls+mix+ema 0.849, all+long 0.886
+2026-11-29 10:00:10 campaign/S_mnv3_small_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.958 @ 40, last-3 0.949, 62s, budget used 7.90 h
+2026-11-29 10:00:50 campaign/S_mnv3_small_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.853 @ 35, last-3 0.841, 40s, budget used 7.92 h
+2026-11-29 10:01:46 campaign/S_mnv3_large_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.936 @ 20, last-3 0.926, 55s, budget used 7.93 h
+2026-11-29 10:02:33 campaign/S_mnv3_large_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.872 @ 47, last-3 0.839, 47s, budget used 7.94 h
+2026-11-29 10:03:38 campaign/S_effnet_b0_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.931 @ 27, last-3 0.911, 65s, budget used 7.96 h
+2026-11-29 10:04:32 campaign/S_effnet_b0_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.849 @ 33, last-3 0.829, 54s, budget used 7.98 h
+2026-11-29 10:05:02 campaign/S_deit_tiny_kl[base]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.960 @ 18, last-3 0.951, 29s, budget used 7.99 h
+2026-11-29 10:05:31 campaign/S_deit_tiny_kl[base]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.864 @ 21, last-3 0.831, 29s, budget used 7.99 h
+2026-11-29 10:06:29 campaign/S_effnet_b2_kl[ema]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.923 @ 40, last-3 0.914, 57s, budget used 8.01 h
+2026-11-29 10:07:20 campaign/S_effnet_b2_kl[ema]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.857 @ 37, last-3 0.845, 52s, budget used 8.02 h
+2026-11-29 10:08:04 campaign/S_convnext_nano_kl[ls]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.951 @ 7, last-3 0.928, 43s, budget used 8.04 h
+2026-11-29 10:08:38 campaign/S_convnext_nano_kl[ls]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.891 @ 20, last-3 0.875, 34s, budget used 8.05 h
+2026-11-29 10:09:16 campaign/S_mnv3_small_dkd[all+long]_from_convnext_s_in22k__base_s0: val F1 best 0.930 @ 35, last-3 0.922, 38s, budget used 8.06 h
+2026-11-29 10:09:54 campaign/S_mnv3_small_dkd[all+long]_from_convnext_s_in22k__base_s1: val F1 best 0.856 @ 17, last-3 0.824, 38s, budget used 8.07 h
+2026-11-29 10:10:39 campaign/S_mnv3_large_dkd[all+long]_from_convnext_s_in22k__base_s0: val F1 best 0.934 @ 40, last-3 0.934, 44s, budget used 8.08 h
+2026-11-29 10:11:23 campaign/S_mnv3_large_dkd[all+long]_from_convnext_s_in22k__base_s1: val F1 best 0.897 @ 33, last-3 0.892, 44s, budget used 8.09 h
+2026-11-29 10:12:16 campaign/S_effnet_b0_dkd[all+long]_from_convnext_s_in22k__base_s0: val F1 best 0.934 @ 51, last-3 0.934, 52s, budget used 8.11 h
+2026-11-29 10:13:08 campaign/S_effnet_b0_dkd[all+long]_from_convnext_s_in22k__base_s1: val F1 best 0.844 @ 12, last-3 0.810, 52s, budget used 8.12 h
+2026-11-29 10:13:38 campaign/S_deit_tiny_dkd[base]_from_convnext_s_in22k__base_s0: val F1 best 0.948 @ 18, last-3 0.922, 30s, budget used 8.13 h
+2026-11-29 10:14:09 campaign/S_deit_tiny_dkd[base]_from_convnext_s_in22k__base_s1: val F1 best 0.847 @ 31, last-3 0.834, 30s, budget used 8.14 h
+2026-11-29 10:14:59 campaign/S_effnet_b2_dkd[ema]_from_convnext_s_in22k__base_s0: val F1 best 0.922 @ 23, last-3 0.913, 49s, budget used 8.15 h
+2026-11-29 10:15:48 campaign/S_effnet_b2_dkd[ema]_from_convnext_s_in22k__base_s1: val F1 best 0.812 @ 23, last-3 0.800, 49s, budget used 8.17 h
+2026-11-29 10:16:20 campaign/S_convnext_nano_dkd[ls]_from_convnext_s_in22k__base_s0: val F1 best 0.943 @ 23, last-3 0.934, 32s, budget used 8.17 h
+2026-11-29 10:16:53 campaign/S_convnext_nano_dkd[ls]_from_convnext_s_in22k__base_s1: val F1 best 0.894 @ 22, last-3 0.885, 32s, budget used 8.18 h
+2026-11-29 10:17:31 campaign/S_mnv3_small_dkd[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.926 @ 30, last-3 0.926, 38s, budget used 8.19 h
+2026-11-29 10:18:09 campaign/S_mnv3_small_dkd[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.838 @ 26, last-3 0.822, 38s, budget used 8.20 h
+2026-11-29 10:18:54 campaign/S_mnv3_large_dkd[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.928 @ 58, last-3 0.926, 44s, budget used 8.22 h
+2026-11-29 10:19:38 campaign/S_mnv3_large_dkd[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.861 @ 40, last-3 0.852, 44s, budget used 8.23 h
+2026-11-29 10:20:31 campaign/S_effnet_b0_dkd[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.927 @ 26, last-3 0.913, 52s, budget used 8.24 h
+2026-11-29 10:21:23 campaign/S_effnet_b0_dkd[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.815 @ 17, last-3 0.809, 52s, budget used 8.26 h
+2026-11-29 10:21:54 campaign/S_deit_tiny_dkd[base]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.946 @ 23, last-3 0.946, 31s, budget used 8.27 h
+2026-11-29 10:22:24 campaign/S_deit_tiny_dkd[base]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.868 @ 30, last-3 0.845, 30s, budget used 8.28 h
+2026-11-29 10:23:15 campaign/S_effnet_b2_dkd[ema]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.903 @ 19, last-3 0.897, 50s, budget used 8.29 h
+2026-11-29 10:24:05 campaign/S_effnet_b2_dkd[ema]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.856 @ 35, last-3 0.825, 50s, budget used 8.30 h
+2026-11-29 10:24:37 campaign/S_convnext_nano_dkd[ls]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s0: val F1 best 0.936 @ 26, last-3 0.928, 32s, budget used 8.31 h
+2026-11-29 10:25:10 campaign/S_convnext_nano_dkd[ls]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s1: val F1 best 0.851 @ 9, last-3 0.833, 32s, budget used 8.32 h
+2026-11-29 10:25:10 DECISION kd_variant: kl_from_ens  kl_from_lead 0.873, kl_from_ens 0.887, dkd_from_lead 0.884, dkd_from_ens 0.877, ce 0.874
+2026-11-29 10:25:10 Campaign split s0 complete
+2026-11-29 10:25:10 Campaign split s1 complete
+2026-11-29 10:25:41 campaign/S_mnv3_small_ce[base]_s2: val F1 best 0.898 @ 13, last-3 0.864, 31s, budget used 8.33 h
+2026-11-29 10:26:18 campaign/S_mnv3_small_ce[all+long]_s2: val F1 best 0.904 @ 28, last-3 0.848, 37s, budget used 8.34 h
+2026-11-29 10:26:55 campaign/S_mnv3_small_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s2: val F1 best 0.948 @ 60, last-3 0.925, 37s, budget used 8.35 h
+2026-11-29 10:27:31 campaign/S_mnv3_large_ce[base]_s2: val F1 best 0.877 @ 3, last-3 0.854, 35s, budget used 8.36 h
+2026-11-29 10:28:15 campaign/S_mnv3_large_ce[all+long]_s2: val F1 best 0.883 @ 40, last-3 0.853, 43s, budget used 8.37 h
+2026-11-29 10:28:59 campaign/S_mnv3_large_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s2: val F1 best 0.931 @ 12, last-3 0.864, 44s, budget used 8.39 h
+2026-11-29 10:29:39 campaign/S_effnet_b0_ce[base]_s2: val F1 best 0.914 @ 17, last-3 0.900, 40s, budget used 8.40 h
+2026-11-29 10:30:31 campaign/S_effnet_b0_ce[all+long]_s2: val F1 best 0.902 @ 11, last-3 0.879, 51s, budget used 8.41 h
+2026-11-29 10:31:23 campaign/S_effnet_b0_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s2: val F1 best 0.943 @ 11, last-3 0.881, 51s, budget used 8.43 h
+2026-11-29 10:31:53 campaign/S_deit_tiny_ce[base]_s2: val F1 best 0.949 @ 5, last-3 0.869, 30s, budget used 8.43 h
+2026-11-29 10:32:23 campaign/S_deit_tiny_kl[base]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s2: val F1 best 0.949 @ 5, last-3 0.913, 30s, budget used 8.44 h
+2026-11-29 10:33:14 campaign/S_effnet_b2_ce[base]_s2: val F1 best 0.896 @ 14, last-3 0.797, 50s, budget used 8.46 h
+2026-11-29 10:34:02 campaign/S_effnet_b2_ce[ema]_s2: val F1 best 0.916 @ 25, last-3 0.868, 48s, budget used 8.47 h
+2026-11-29 10:34:51 campaign/S_effnet_b2_kl[ema]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s2: val F1 best 0.946 @ 5, last-3 0.920, 48s, budget used 8.48 h
+2026-11-29 10:35:24 campaign/S_convnext_nano_ce[base]_s2: val F1 best 0.943 @ 17, last-3 0.864, 33s, budget used 8.49 h
+2026-11-29 10:35:56 campaign/S_convnext_nano_ce[ls]_s2: val F1 best 0.958 @ 14, last-3 0.912, 32s, budget used 8.50 h
+2026-11-29 10:36:28 campaign/S_convnext_nano_kl[ls]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s2: val F1 best 0.966 @ 17, last-3 0.951, 32s, budget used 8.51 h
+2026-11-29 10:36:28 Campaign split s2 complete
+2026-11-29 10:37:02 campaign/S_mnv3_small_ce[base]_s3: val F1 best 0.870 @ 24, last-3 0.792, 34s, budget used 8.52 h
+2026-11-29 10:37:40 campaign/S_mnv3_small_ce[all+long]_s3: val F1 best 0.862 @ 47, last-3 0.824, 38s, budget used 8.53 h
+2026-11-29 10:38:19 campaign/S_mnv3_small_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s3: val F1 best 0.857 @ 40, last-3 0.854, 38s, budget used 8.54 h
+2026-11-29 10:38:58 campaign/S_mnv3_large_ce[base]_s3: val F1 best 0.918 @ 10, last-3 0.844, 39s, budget used 8.55 h
+2026-11-29 10:39:42 campaign/S_mnv3_large_ce[all+long]_s3: val F1 best 0.866 @ 50, last-3 0.848, 44s, budget used 8.56 h
+2026-11-29 10:40:27 campaign/S_mnv3_large_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s3: val F1 best 0.894 @ 16, last-3 0.866, 44s, budget used 8.58 h
+2026-11-29 10:41:11 campaign/S_effnet_b0_ce[base]_s3: val F1 best 0.850 @ 21, last-3 0.817, 43s, budget used 8.59 h
+2026-11-29 10:42:03 campaign/S_effnet_b0_ce[all+long]_s3: val F1 best 0.876 @ 26, last-3 0.826, 52s, budget used 8.60 h
+2026-11-29 10:42:55 campaign/S_effnet_b0_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s3: val F1 best 0.889 @ 10, last-3 0.841, 52s, budget used 8.62 h
+2026-11-29 10:43:26 campaign/S_deit_tiny_ce[base]_s3: val F1 best 0.882 @ 14, last-3 0.844, 31s, budget used 8.63 h
+2026-11-29 10:43:56 campaign/S_deit_tiny_kl[base]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s3: val F1 best 0.852 @ 12, last-3 0.834, 31s, budget used 8.63 h
+2026-11-29 10:44:50 campaign/S_effnet_b2_ce[base]_s3: val F1 best 0.912 @ 17, last-3 0.831, 53s, budget used 8.65 h
+2026-11-29 10:45:39 campaign/S_effnet_b2_ce[ema]_s3: val F1 best 0.939 @ 9, last-3 0.870, 49s, budget used 8.66 h
+2026-11-29 10:46:28 campaign/S_effnet_b2_kl[ema]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s3: val F1 best 0.878 @ 22, last-3 0.858, 49s, budget used 8.68 h
+2026-11-29 10:47:04 campaign/S_convnext_nano_ce[base]_s3: val F1 best 0.886 @ 12, last-3 0.849, 36s, budget used 8.69 h
+2026-11-29 10:47:36 campaign/S_convnext_nano_ce[ls]_s3: val F1 best 0.879 @ 26, last-3 0.862, 32s, budget used 8.70 h
+2026-11-29 10:48:09 campaign/S_convnext_nano_kl[ls]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s3: val F1 best 0.865 @ 16, last-3 0.857, 32s, budget used 8.70 h
+2026-11-29 10:48:09 Campaign split s3 complete
+2026-11-29 10:48:39 campaign/S_mnv3_small_ce[base]_s4: val F1 best 0.867 @ 20, last-3 0.842, 30s, budget used 8.71 h
+2026-11-29 10:49:16 campaign/S_mnv3_small_ce[all+long]_s4: val F1 best 0.877 @ 52, last-3 0.860, 37s, budget used 8.72 h
+2026-11-29 10:49:54 campaign/S_mnv3_small_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s4: val F1 best 0.897 @ 20, last-3 0.868, 38s, budget used 8.73 h
+2026-11-29 10:50:29 campaign/S_mnv3_large_ce[base]_s4: val F1 best 0.869 @ 27, last-3 0.857, 34s, budget used 8.74 h
+2026-11-29 10:51:13 campaign/S_mnv3_large_ce[all+long]_s4: val F1 best 0.921 @ 43, last-3 0.906, 44s, budget used 8.76 h
+2026-11-29 10:51:59 campaign/S_mnv3_large_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s4: val F1 best 0.904 @ 36, last-3 0.895, 45s, budget used 8.77 h
+2026-11-29 10:52:39 campaign/S_effnet_b0_ce[base]_s4: val F1 best 0.874 @ 22, last-3 0.866, 40s, budget used 8.78 h
+2026-11-29 10:53:30 campaign/S_effnet_b0_ce[all+long]_s4: val F1 best 0.876 @ 7, last-3 0.848, 51s, budget used 8.79 h
+2026-11-29 10:54:22 campaign/S_effnet_b0_kl[all+long]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s4: val F1 best 0.878 @ 12, last-3 0.875, 52s, budget used 8.81 h
+2026-11-29 10:54:53 campaign/S_deit_tiny_ce[base]_s4: val F1 best 0.897 @ 8, last-3 0.856, 31s, budget used 8.82 h
+2026-11-29 10:55:25 campaign/S_deit_tiny_kl[base]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s4: val F1 best 0.918 @ 18, last-3 0.912, 31s, budget used 8.83 h
+2026-11-29 10:56:14 campaign/S_effnet_b2_ce[base]_s4: val F1 best 0.944 @ 30, last-3 0.938, 49s, budget used 8.84 h
+2026-11-29 10:57:03 campaign/S_effnet_b2_ce[ema]_s4: val F1 best 0.918 @ 20, last-3 0.891, 49s, budget used 8.85 h
+2026-11-29 10:57:52 campaign/S_effnet_b2_kl[ema]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s4: val F1 best 0.893 @ 12, last-3 0.876, 49s, budget used 8.87 h
+2026-11-29 10:58:26 campaign/S_convnext_nano_ce[base]_s4: val F1 best 0.873 @ 13, last-3 0.859, 33s, budget used 8.88 h
+2026-11-29 10:58:58 campaign/S_convnext_nano_ce[ls]_s4: val F1 best 0.914 @ 21, last-3 0.897, 32s, budget used 8.88 h
+2026-11-29 10:59:30 campaign/S_convnext_nano_kl[ls]_from_convnext_t_in1k__all+long&dinov2_vitb14__ls&dinov2_vitl14__all+long&convnext_s_in22k__base_s4: val F1 best 0.905 @ 21, last-3 0.905, 32s, budget used 8.89 h
+2026-11-29 10:59:30 Campaign split s4 complete
+2026-11-29 10:59:30 Campaign complete
+2026-11-29 10:59:55 Queue start; budget used so far 2.57 of 14.0 h
+2026-11-29 10:59:55 Split s0 complete
+2026-11-29 10:59:55 Split s1 complete
+2026-11-29 11:00:37 runs/T_convnext_t_in1k_s2: val F1 best 0.967 @ 6, last-3 0.893, 42s, budget used 2.59 h
+2026-11-29 11:00:53 runs/T_convnext_t_in1k_s2_f0: val F1 best 0.884 @ 10, last-3 0.829, 16s, budget used 2.59 h
+2026-11-29 11:01:08 runs/T_convnext_t_in1k_s2_f1: val F1 best 0.921 @ 11, last-3 0.921, 15s, budget used 2.59 h
+2026-11-29 11:01:25 runs/T_convnext_t_in1k_s2_f2: val F1 best 0.943 @ 15, last-3 0.807, 16s, budget used 2.60 h
+2026-11-29 11:02:08 runs/T_dinov2_vitb14_s2: val F1 best 0.894 @ 5, last-3 0.873, 43s, budget used 2.61 h
+2026-11-29 11:02:32 runs/T_dinov2_vitb14_s2_f0: val F1 best 0.882 @ 5, last-3 0.829, 23s, budget used 2.62 h
+2026-11-29 11:02:55 runs/T_dinov2_vitb14_s2_f1: val F1 best 0.917 @ 5, last-3 0.856, 23s, budget used 2.62 h
+2026-11-29 11:03:19 runs/T_dinov2_vitb14_s2_f2: val F1 best 0.939 @ 6, last-3 0.903, 23s, budget used 2.63 h
+2026-11-29 11:03:33 kd_convnext_t_in1k_s2/T2_a0.5_f0: val F1 best 0.867 @ 27, last-3 0.856, 13s, budget used 2.63 h
+2026-11-29 11:03:46 kd_convnext_t_in1k_s2/T2_a0.5_f1: val F1 best 0.882 @ 25, last-3 0.865, 13s, budget used 2.64 h
+2026-11-29 11:04:01 kd_convnext_t_in1k_s2/T2_a0.5_f2: val F1 best 0.849 @ 32, last-3 0.840, 15s, budget used 2.64 h
+2026-11-29 11:04:15 kd_convnext_t_in1k_s2/T2_a0.9_f0: val F1 best 0.858 @ 25, last-3 0.821, 14s, budget used 2.65 h
+2026-11-29 11:04:29 kd_convnext_t_in1k_s2/T2_a0.9_f1: val F1 best 0.871 @ 29, last-3 0.862, 13s, budget used 2.65 h
+2026-11-29 11:04:43 kd_convnext_t_in1k_s2/T2_a0.9_f2: val F1 best 0.838 @ 32, last-3 0.827, 14s, budget used 2.65 h
+2026-11-29 11:04:56 kd_convnext_t_in1k_s2/T4_a0.5_f0: val F1 best 0.898 @ 26, last-3 0.861, 13s, budget used 2.66 h
+2026-11-29 11:05:10 kd_convnext_t_in1k_s2/T4_a0.5_f1: val F1 best 0.905 @ 34, last-3 0.899, 13s, budget used 2.66 h
+2026-11-29 11:05:24 kd_convnext_t_in1k_s2/T4_a0.5_f2: val F1 best 0.852 @ 29, last-3 0.843, 13s, budget used 2.66 h
+2026-11-29 11:05:37 kd_convnext_t_in1k_s2/T4_a0.9_f0: val F1 best 0.853 @ 21, last-3 0.849, 13s, budget used 2.67 h
+2026-11-29 11:05:51 kd_convnext_t_in1k_s2/T4_a0.9_f1: val F1 best 0.888 @ 23, last-3 0.878, 13s, budget used 2.67 h
+2026-11-29 11:06:04 kd_convnext_t_in1k_s2/T4_a0.9_f2: val F1 best 0.847 @ 18, last-3 0.843, 13s, budget used 2.68 h
+2026-11-29 11:06:05 KD HPO convnext_t_in1k s2: T=4 alpha=0.5
+2026-11-29 11:06:18 kd_dinov2_vitb14_s2/T2_a0.5_f0: val F1 best 0.866 @ 40, last-3 0.860, 13s, budget used 2.68 h
+2026-11-29 11:06:32 kd_dinov2_vitb14_s2/T2_a0.5_f1: val F1 best 0.902 @ 23, last-3 0.877, 13s, budget used 2.68 h
+2026-11-29 11:06:45 kd_dinov2_vitb14_s2/T2_a0.5_f2: val F1 best 0.857 @ 37, last-3 0.855, 13s, budget used 2.69 h
+2026-11-29 11:06:59 kd_dinov2_vitb14_s2/T2_a0.9_f0: val F1 best 0.848 @ 27, last-3 0.833, 13s, budget used 2.69 h
+2026-11-29 11:07:12 kd_dinov2_vitb14_s2/T2_a0.9_f1: val F1 best 0.865 @ 22, last-3 0.850, 13s, budget used 2.70 h
+2026-11-29 11:07:26 kd_dinov2_vitb14_s2/T2_a0.9_f2: val F1 best 0.831 @ 14, last-3 0.784, 13s, budget used 2.70 h
+2026-11-29 11:07:39 kd_dinov2_vitb14_s2/T4_a0.5_f0: val F1 best 0.888 @ 30, last-3 0.869, 13s, budget used 2.70 h
+2026-11-29 11:07:53 kd_dinov2_vitb14_s2/T4_a0.5_f1: val F1 best 0.882 @ 25, last-3 0.872, 13s, budget used 2.71 h
+2026-11-29 11:08:07 kd_dinov2_vitb14_s2/T4_a0.5_f2: val F1 best 0.848 @ 10, last-3 0.809, 13s, budget used 2.71 h
+2026-11-29 11:08:20 kd_dinov2_vitb14_s2/T4_a0.9_f0: val F1 best 0.866 @ 38, last-3 0.858, 13s, budget used 2.71 h
+2026-11-29 11:08:34 kd_dinov2_vitb14_s2/T4_a0.9_f1: val F1 best 0.898 @ 21, last-3 0.883, 13s, budget used 2.72 h
+2026-11-29 11:08:47 kd_dinov2_vitb14_s2/T4_a0.9_f2: val F1 best 0.849 @ 29, last-3 0.812, 13s, budget used 2.72 h
+2026-11-29 11:08:48 KD HPO dinov2_vitb14 s2: T=2 alpha=0.5
+2026-11-29 11:09:15 runs/S_mnv3_small_ce_s2: val F1 best 0.899 @ 31, last-3 0.859, 27s, budget used 2.73 h
+2026-11-29 11:09:48 runs/S_mnv3_large_ce_s2: val F1 best 0.907 @ 4, last-3 0.829, 32s, budget used 2.74 h
+2026-11-29 11:10:25 runs/S_effnet_b0_ce_s2: val F1 best 0.921 @ 16, last-3 0.864, 37s, budget used 2.75 h
+2026-11-29 11:10:55 runs/S_deit_tiny_ce_s2: val F1 best 0.924 @ 9, last-3 0.863, 30s, budget used 2.76 h
+2026-11-29 11:11:23 runs/S_mnv3_small_kd-cf_convnext_t_in1k_s2: val F1 best 0.922 @ 22, last-3 0.905, 27s, budget used 2.76 h
+2026-11-29 11:11:56 runs/S_mnv3_large_kd-cf_convnext_t_in1k_s2: val F1 best 0.916 @ 25, last-3 0.878, 33s, budget used 2.77 h
+2026-11-29 11:12:34 runs/S_effnet_b0_kd-cf_convnext_t_in1k_s2: val F1 best 0.914 @ 8, last-3 0.837, 37s, budget used 2.78 h
+2026-11-29 11:13:04 runs/S_deit_tiny_kd-cf_convnext_t_in1k_s2: val F1 best 0.955 @ 10, last-3 0.909, 30s, budget used 2.79 h
+2026-11-29 11:13:32 runs/S_mnv3_small_kd-cf_dinov2_vitb14_s2: val F1 best 0.931 @ 31, last-3 0.887, 28s, budget used 2.80 h
+2026-11-29 11:14:04 runs/S_mnv3_large_kd-cf_dinov2_vitb14_s2: val F1 best 0.967 @ 22, last-3 0.909, 32s, budget used 2.81 h
+2026-11-29 11:14:42 runs/S_effnet_b0_kd-cf_dinov2_vitb14_s2: val F1 best 0.937 @ 15, last-3 0.937, 37s, budget used 2.82 h
+2026-11-29 11:15:12 runs/S_deit_tiny_kd-cf_dinov2_vitb14_s2: val F1 best 0.958 @ 4, last-3 0.927, 30s, budget used 2.83 h
+2026-11-29 11:15:40 runs/S_mnv3_small_kd-insample_convnext_t_in1k_s2: val F1 best 0.943 @ 21, last-3 0.903, 27s, budget used 2.84 h
+2026-11-29 11:16:08 runs/S_mnv3_small_kd-insample_dinov2_vitb14_s2: val F1 best 0.960 @ 18, last-3 0.894, 27s, budget used 2.84 h
+2026-11-29 11:16:36 runs/S_mnv3_small_ce_bg_s2: val F1 best 0.941 @ 15, last-3 0.836, 28s, budget used 2.85 h
+2026-11-29 11:17:05 runs/S_mnv3_small_kd-cf_dinov2_vitb14_bg_s2: val F1 best 0.937 @ 32, last-3 0.920, 28s, budget used 2.86 h
+2026-11-29 11:17:05 Split s2 complete
+2026-11-29 11:17:38 runs/T_convnext_t_in1k_s3: val F1 best 0.866 @ 12, last-3 0.834, 33s, budget used 2.87 h
+2026-11-29 11:17:54 runs/T_convnext_t_in1k_s3_f0: val F1 best 0.857 @ 17, last-3 0.829, 16s, budget used 2.87 h
+2026-11-29 11:18:10 runs/T_convnext_t_in1k_s3_f1: val F1 best 0.849 @ 16, last-3 0.836, 15s, budget used 2.88 h
+2026-11-29 11:18:26 runs/T_convnext_t_in1k_s3_f2: val F1 best 0.816 @ 15, last-3 0.805, 16s, budget used 2.88 h
+2026-11-29 11:19:10 runs/T_dinov2_vitb14_s3: val F1 best 0.856 @ 21, last-3 0.850, 44s, budget used 2.89 h
+2026-11-29 11:19:34 runs/T_dinov2_vitb14_s3_f0: val F1 best 0.910 @ 10, last-3 0.893, 23s, budget used 2.90 h
+2026-11-29 11:19:58 runs/T_dinov2_vitb14_s3_f1: val F1 best 0.917 @ 19, last-3 0.911, 24s, budget used 2.91 h
+2026-11-29 11:20:21 runs/T_dinov2_vitb14_s3_f2: val F1 best 0.853 @ 7, last-3 0.770, 23s, budget used 2.91 h
+2026-11-29 11:20:35 kd_convnext_t_in1k_s3/T2_a0.5_f0: val F1 best 0.879 @ 20, last-3 0.866, 13s, budget used 2.92 h
+2026-11-29 11:20:49 kd_convnext_t_in1k_s3/T2_a0.5_f1: val F1 best 0.906 @ 20, last-3 0.887, 13s, budget used 2.92 h
+2026-11-29 11:21:02 kd_convnext_t_in1k_s3/T2_a0.5_f2: val F1 best 0.861 @ 32, last-3 0.838, 13s, budget used 2.93 h
+2026-11-29 11:21:16 kd_convnext_t_in1k_s3/T2_a0.9_f0: val F1 best 0.867 @ 19, last-3 0.835, 13s, budget used 2.93 h
+2026-11-29 11:21:30 kd_convnext_t_in1k_s3/T2_a0.9_f1: val F1 best 0.896 @ 32, last-3 0.882, 13s, budget used 2.93 h
+2026-11-29 11:21:43 kd_convnext_t_in1k_s3/T2_a0.9_f2: val F1 best 0.845 @ 17, last-3 0.834, 13s, budget used 2.94 h
+2026-11-29 11:21:57 kd_convnext_t_in1k_s3/T4_a0.5_f0: val F1 best 0.896 @ 32, last-3 0.889, 13s, budget used 2.94 h
+2026-11-29 11:22:10 kd_convnext_t_in1k_s3/T4_a0.5_f1: val F1 best 0.924 @ 38, last-3 0.921, 13s, budget used 2.94 h
+2026-11-29 11:22:24 kd_convnext_t_in1k_s3/T4_a0.5_f2: val F1 best 0.863 @ 14, last-3 0.844, 13s, budget used 2.95 h
+2026-11-29 11:22:38 kd_convnext_t_in1k_s3/T4_a0.9_f0: val F1 best 0.879 @ 18, last-3 0.869, 13s, budget used 2.95 h
+2026-11-29 11:22:52 kd_convnext_t_in1k_s3/T4_a0.9_f1: val F1 best 0.904 @ 23, last-3 0.884, 13s, budget used 2.96 h
+2026-11-29 11:23:05 kd_convnext_t_in1k_s3/T4_a0.9_f2: val F1 best 0.870 @ 33, last-3 0.862, 13s, budget used 2.96 h
+2026-11-29 11:23:05 KD HPO convnext_t_in1k s3: T=4 alpha=0.5
+2026-11-29 11:23:19 kd_dinov2_vitb14_s3/T2_a0.5_f0: val F1 best 0.879 @ 31, last-3 0.869, 13s, budget used 2.96 h
+2026-11-29 11:23:32 kd_dinov2_vitb14_s3/T2_a0.5_f1: val F1 best 0.916 @ 23, last-3 0.902, 13s, budget used 2.97 h
+2026-11-29 11:23:46 kd_dinov2_vitb14_s3/T2_a0.5_f2: val F1 best 0.871 @ 18, last-3 0.851, 13s, budget used 2.97 h
+2026-11-29 11:24:00 kd_dinov2_vitb14_s3/T2_a0.9_f0: val F1 best 0.888 @ 23, last-3 0.859, 13s, budget used 2.97 h
+2026-11-29 11:24:13 kd_dinov2_vitb14_s3/T2_a0.9_f1: val F1 best 0.929 @ 31, last-3 0.916, 13s, budget used 2.98 h
+2026-11-29 11:24:27 kd_dinov2_vitb14_s3/T2_a0.9_f2: val F1 best 0.901 @ 34, last-3 0.897, 13s, budget used 2.98 h
+2026-11-29 11:24:40 kd_dinov2_vitb14_s3/T4_a0.5_f0: val F1 best 0.918 @ 27, last-3 0.909, 13s, budget used 2.99 h
+2026-11-29 11:24:54 kd_dinov2_vitb14_s3/T4_a0.5_f1: val F1 best 0.942 @ 33, last-3 0.929, 13s, budget used 2.99 h
+2026-11-29 11:25:08 kd_dinov2_vitb14_s3/T4_a0.5_f2: val F1 best 0.884 @ 39, last-3 0.881, 13s, budget used 2.99 h
+2026-11-29 11:25:21 kd_dinov2_vitb14_s3/T4_a0.9_f0: val F1 best 0.901 @ 26, last-3 0.890, 13s, budget used 3.00 h
+2026-11-29 11:25:35 kd_dinov2_vitb14_s3/T4_a0.9_f1: val F1 best 0.933 @ 26, last-3 0.925, 13s, budget used 3.00 h
+2026-11-29 11:25:48 kd_dinov2_vitb14_s3/T4_a0.9_f2: val F1 best 0.902 @ 29, last-3 0.890, 13s, budget used 3.01 h
+2026-11-29 11:25:49 KD HPO dinov2_vitb14 s3: T=4 alpha=0.5
+2026-11-29 11:26:16 runs/S_mnv3_small_ce_s3: val F1 best 0.862 @ 27, last-3 0.840, 28s, budget used 3.01 h
+2026-11-29 11:26:49 runs/S_mnv3_large_ce_s3: val F1 best 0.861 @ 9, last-3 0.737, 33s, budget used 3.02 h
+2026-11-29 11:27:27 runs/S_effnet_b0_ce_s3: val F1 best 0.839 @ 19, last-3 0.782, 38s, budget used 3.03 h
+2026-11-29 11:27:58 runs/S_deit_tiny_ce_s3: val F1 best 0.886 @ 24, last-3 0.873, 30s, budget used 3.04 h
+2026-11-29 11:28:26 runs/S_mnv3_small_kd-cf_convnext_t_in1k_s3: val F1 best 0.871 @ 20, last-3 0.842, 28s, budget used 3.05 h
+2026-11-29 11:28:59 runs/S_mnv3_large_kd-cf_convnext_t_in1k_s3: val F1 best 0.904 @ 18, last-3 0.828, 33s, budget used 3.06 h
+2026-11-29 11:29:38 runs/S_effnet_b0_kd-cf_convnext_t_in1k_s3: val F1 best 0.866 @ 33, last-3 0.866, 38s, budget used 3.07 h
+2026-11-29 11:30:09 runs/S_deit_tiny_kd-cf_convnext_t_in1k_s3: val F1 best 0.890 @ 12, last-3 0.874, 31s, budget used 3.08 h
+2026-11-29 11:30:37 runs/S_mnv3_small_kd-cf_dinov2_vitb14_s3: val F1 best 0.866 @ 29, last-3 0.846, 28s, budget used 3.09 h
+2026-11-29 11:31:11 runs/S_mnv3_large_kd-cf_dinov2_vitb14_s3: val F1 best 0.854 @ 14, last-3 0.793, 33s, budget used 3.09 h
+2026-11-29 11:31:49 runs/S_effnet_b0_kd-cf_dinov2_vitb14_s3: val F1 best 0.854 @ 9, last-3 0.815, 38s, budget used 3.11 h
+2026-11-29 11:32:19 runs/S_deit_tiny_kd-cf_dinov2_vitb14_s3: val F1 best 0.854 @ 14, last-3 0.831, 30s, budget used 3.11 h
+2026-11-29 11:32:48 runs/S_mnv3_small_kd-insample_convnext_t_in1k_s3: val F1 best 0.877 @ 9, last-3 0.832, 28s, budget used 3.12 h
+2026-11-29 11:33:16 runs/S_mnv3_small_kd-insample_dinov2_vitb14_s3: val F1 best 0.863 @ 17, last-3 0.836, 28s, budget used 3.13 h
+2026-11-29 11:33:45 runs/S_mnv3_small_ce_bg_s3: val F1 best 0.834 @ 22, last-3 0.797, 29s, budget used 3.14 h
+2026-11-29 11:34:14 runs/S_mnv3_small_kd-cf_dinov2_vitb14_bg_s3: val F1 best 0.828 @ 34, last-3 0.817, 29s, budget used 3.15 h
+2026-11-29 11:34:15 Split s3 complete
+2026-11-29 11:34:48 runs/T_convnext_t_in1k_s4: val F1 best 0.910 @ 17, last-3 0.877, 33s, budget used 3.16 h
+2026-11-29 11:35:04 runs/T_convnext_t_in1k_s4_f0: val F1 best 0.918 @ 18, last-3 0.901, 15s, budget used 3.16 h
+2026-11-29 11:35:19 runs/T_convnext_t_in1k_s4_f1: val F1 best 0.856 @ 5, last-3 0.814, 15s, budget used 3.16 h
+2026-11-29 11:35:34 runs/T_convnext_t_in1k_s4_f2: val F1 best 0.909 @ 25, last-3 0.909, 15s, budget used 3.17 h
+2026-11-29 11:36:18 runs/T_dinov2_vitb14_s4: val F1 best 0.901 @ 10, last-3 0.867, 44s, budget used 3.18 h
+2026-11-29 11:36:42 runs/T_dinov2_vitb14_s4_f0: val F1 best 0.903 @ 18, last-3 0.891, 24s, budget used 3.19 h
+2026-11-29 11:37:06 runs/T_dinov2_vitb14_s4_f1: val F1 best 0.864 @ 6, last-3 0.860, 23s, budget used 3.19 h
+2026-11-29 11:37:29 runs/T_dinov2_vitb14_s4_f2: val F1 best 0.891 @ 20, last-3 0.891, 24s, budget used 3.20 h
+2026-11-29 11:37:43 kd_convnext_t_in1k_s4/T2_a0.5_f0: val F1 best 0.878 @ 33, last-3 0.868, 13s, budget used 3.20 h
+2026-11-29 11:37:57 kd_convnext_t_in1k_s4/T2_a0.5_f1: val F1 best 0.939 @ 32, last-3 0.934, 13s, budget used 3.21 h
+2026-11-29 11:38:10 kd_convnext_t_in1k_s4/T2_a0.5_f2: val F1 best 0.838 @ 32, last-3 0.826, 13s, budget used 3.21 h
+2026-11-29 11:38:24 kd_convnext_t_in1k_s4/T2_a0.9_f0: val F1 best 0.877 @ 23, last-3 0.845, 13s, budget used 3.22 h
+2026-11-29 11:38:38 kd_convnext_t_in1k_s4/T2_a0.9_f1: val F1 best 0.938 @ 30, last-3 0.923, 13s, budget used 3.22 h
+2026-11-29 11:38:51 kd_convnext_t_in1k_s4/T2_a0.9_f2: val F1 best 0.840 @ 28, last-3 0.809, 13s, budget used 3.22 h
+2026-11-29 11:39:05 kd_convnext_t_in1k_s4/T4_a0.5_f0: val F1 best 0.879 @ 30, last-3 0.864, 13s, budget used 3.23 h
+2026-11-29 11:39:18 kd_convnext_t_in1k_s4/T4_a0.5_f1: val F1 best 0.965 @ 31, last-3 0.946, 13s, budget used 3.23 h
+2026-11-29 11:39:32 kd_convnext_t_in1k_s4/T4_a0.5_f2: val F1 best 0.868 @ 29, last-3 0.851, 13s, budget used 3.23 h
+2026-11-29 11:39:46 kd_convnext_t_in1k_s4/T4_a0.9_f0: val F1 best 0.824 @ 38, last-3 0.821, 13s, budget used 3.24 h
+2026-11-29 11:40:00 kd_convnext_t_in1k_s4/T4_a0.9_f1: val F1 best 0.955 @ 30, last-3 0.950, 13s, budget used 3.24 h
+2026-11-29 11:40:13 kd_convnext_t_in1k_s4/T4_a0.9_f2: val F1 best 0.840 @ 18, last-3 0.817, 13s, budget used 3.25 h
+2026-11-29 11:40:13 KD HPO convnext_t_in1k s4: T=4 alpha=0.5
+2026-11-29 11:40:27 kd_dinov2_vitb14_s4/T2_a0.5_f0: val F1 best 0.870 @ 33, last-3 0.856, 13s, budget used 3.25 h
+2026-11-29 11:40:40 kd_dinov2_vitb14_s4/T2_a0.5_f1: val F1 best 0.941 @ 22, last-3 0.925, 13s, budget used 3.25 h
+2026-11-29 11:40:54 kd_dinov2_vitb14_s4/T2_a0.5_f2: val F1 best 0.897 @ 26, last-3 0.884, 13s, budget used 3.26 h
+2026-11-29 11:41:08 kd_dinov2_vitb14_s4/T2_a0.9_f0: val F1 best 0.873 @ 26, last-3 0.837, 13s, budget used 3.26 h
+2026-11-29 11:41:22 kd_dinov2_vitb14_s4/T2_a0.9_f1: val F1 best 0.950 @ 12, last-3 0.931, 13s, budget used 3.26 h
+2026-11-29 11:41:35 kd_dinov2_vitb14_s4/T2_a0.9_f2: val F1 best 0.898 @ 27, last-3 0.893, 13s, budget used 3.27 h
+2026-11-29 11:41:49 kd_dinov2_vitb14_s4/T4_a0.5_f0: val F1 best 0.873 @ 28, last-3 0.855, 13s, budget used 3.27 h
+2026-11-29 11:42:02 kd_dinov2_vitb14_s4/T4_a0.5_f1: val F1 best 0.959 @ 32, last-3 0.948, 13s, budget used 3.28 h
+2026-11-29 11:42:16 kd_dinov2_vitb14_s4/T4_a0.5_f2: val F1 best 0.917 @ 30, last-3 0.903, 13s, budget used 3.28 h
+2026-11-29 11:42:30 kd_dinov2_vitb14_s4/T4_a0.9_f0: val F1 best 0.876 @ 25, last-3 0.855, 13s, budget used 3.28 h
+2026-11-29 11:42:43 kd_dinov2_vitb14_s4/T4_a0.9_f1: val F1 best 0.962 @ 26, last-3 0.948, 13s, budget used 3.29 h
+2026-11-29 11:42:57 kd_dinov2_vitb14_s4/T4_a0.9_f2: val F1 best 0.885 @ 37, last-3 0.878, 13s, budget used 3.29 h
+2026-11-29 11:42:57 KD HPO dinov2_vitb14 s4: T=4 alpha=0.5
+2026-11-29 11:43:25 runs/S_mnv3_small_ce_s4: val F1 best 0.869 @ 23, last-3 0.824, 28s, budget used 3.30 h
+2026-11-29 11:43:57 runs/S_mnv3_large_ce_s4: val F1 best 0.902 @ 19, last-3 0.876, 32s, budget used 3.31 h
+2026-11-29 11:44:35 runs/S_effnet_b0_ce_s4: val F1 best 0.851 @ 25, last-3 0.845, 37s, budget used 3.32 h
+2026-11-29 11:45:05 runs/S_deit_tiny_ce_s4: val F1 best 0.914 @ 28, last-3 0.914, 30s, budget used 3.33 h
+2026-11-29 11:45:33 runs/S_mnv3_small_kd-cf_convnext_t_in1k_s4: val F1 best 0.858 @ 16, last-3 0.815, 28s, budget used 3.33 h
+2026-11-29 11:46:05 runs/S_mnv3_large_kd-cf_convnext_t_in1k_s4: val F1 best 0.895 @ 18, last-3 0.875, 32s, budget used 3.34 h
+2026-11-29 11:46:43 runs/S_effnet_b0_kd-cf_convnext_t_in1k_s4: val F1 best 0.890 @ 22, last-3 0.864, 37s, budget used 3.35 h
+2026-11-29 11:47:13 runs/S_deit_tiny_kd-cf_convnext_t_in1k_s4: val F1 best 0.911 @ 8, last-3 0.882, 30s, budget used 3.36 h
+2026-11-29 11:47:41 runs/S_mnv3_small_kd-cf_dinov2_vitb14_s4: val F1 best 0.868 @ 11, last-3 0.847, 27s, budget used 3.37 h
+2026-11-29 11:48:14 runs/S_mnv3_large_kd-cf_dinov2_vitb14_s4: val F1 best 0.903 @ 27, last-3 0.889, 33s, budget used 3.38 h
+2026-11-29 11:48:52 runs/S_effnet_b0_kd-cf_dinov2_vitb14_s4: val F1 best 0.888 @ 24, last-3 0.866, 37s, budget used 3.39 h
+2026-11-29 11:49:22 runs/S_deit_tiny_kd-cf_dinov2_vitb14_s4: val F1 best 0.879 @ 15, last-3 0.862, 30s, budget used 3.40 h
+2026-11-29 11:49:50 runs/S_mnv3_small_kd-insample_convnext_t_in1k_s4: val F1 best 0.904 @ 40, last-3 0.899, 27s, budget used 3.41 h
+2026-11-29 11:50:18 runs/S_mnv3_small_kd-insample_dinov2_vitb14_s4: val F1 best 0.904 @ 13, last-3 0.851, 27s, budget used 3.41 h
+2026-11-29 11:50:46 runs/S_mnv3_small_ce_bg_s4: val F1 best 0.889 @ 24, last-3 0.878, 28s, budget used 3.42 h
+2026-11-29 11:51:15 runs/S_mnv3_small_kd-cf_dinov2_vitb14_bg_s4: val F1 best 0.865 @ 20, last-3 0.839, 28s, budget used 3.43 h
+2026-11-29 11:51:15 Split s4 complete
+2026-11-29 11:51:15 Queue complete
