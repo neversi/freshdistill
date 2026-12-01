@@ -4,7 +4,7 @@ The weights are published as assets of the `v1.0` GitHub release, not committed.
 their SHA-256:
 
 ```bash
-make checkpoints        # or: python scripts/download_checkpoints.py --repo OWNER/freshdistill --tag v1.0
+make checkpoints
 ```
 
 `manifest.csv` lists every file with its model, arm (`ce-base`, `ce-best`, `kd-ens`), recipe, original run

@@ -68,7 +68,7 @@ docs/           HPO methodology
 Python ≥ 3.11. The reported run used Python 3.13, torch 2.14.1 (CUDA 13.0) and timm 1.0.31 on one A100 40 GB.
 
 ```bash
-git clone https://github.com/OWNER/freshdistill.git
+git clone https://github.com/neversi/freshdistill.git
 cd freshdistill
 python -m venv .venv && source .venv/bin/activate
 make install          # or: pip install -e .     (add `make dev` for tests, ruff and Jupyter)

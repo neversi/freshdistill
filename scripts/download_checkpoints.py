@@ -1,6 +1,6 @@
 """Download the released checkpoints listed in checkpoints/manifest.csv and verify their SHA-256.
 
-python scripts/download_checkpoints.py [--repo OWNER/freshdistill] [--tag v1.0] [--only mnv3_small_kd-ens_s0.pt]
+python scripts/download_checkpoints.py [--repo neversi/freshdistill] [--tag v1.0] [--only mnv3_small_kd-ens_s0.pt]
 """
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ import requests
 from freshdistill.utils import file_sha256
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-GITHUB_REPO = os.environ.get("FD_GITHUB_REPO", "OWNER/freshdistill")
+GITHUB_REPO = os.environ.get("FD_GITHUB_REPO", "neversi/freshdistill")
 
 
 def main() -> None:
